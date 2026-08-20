@@ -6,9 +6,9 @@ source = {
 }
 
 description = {
-    summary = "Lua implementation of the T1K protocol for Chaitin SafeLine Web Application Firewall",
+    summary = "Lua implementation of the T1K protocol for HiTechCloud vCWAF Web Application Firewall",
     detailed = [[
-      Check https://waf-ce.chaitin.cn/ for more information about Chaitin SafeLine Web Application Firewall.
+      Check https://hitechwaf.vn/ for more information about HiTechCloud vCWAF Web Application Firewall.
     ]],
     homepage = "https://github.com/chaitin/lua-resty-t1k",
     license = "Apache License 2.0",

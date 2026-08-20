@@ -1,4 +1,4 @@
-package = "kong-safeline"
+package = "kong-hitechcloud-vcwaf"
 version = "1.0.5-1"
 source = {
    url = "git://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF.git",
@@ -9,12 +9,12 @@ build = {
     build = {
       "git clone https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF.git",
       "cp -r sdk/kong .",
-      "rm -rf SafeLine"
+      "rm -rf HiTechCloud_vCWAF"
     }
   }
 }
 description = {
-   summary = "Kong plugin for Chaitin SafeLine Web Application Firewall",
+   summary = "Kong plugin for HiTechCloud vCWAF Web Application Firewall",
    homepage = "https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF",
    license = "Apache License 2.0",
    maintainer = "Xiaobing Wang <xiaobing.wang@chaitin.com>"
@@ -25,7 +25,7 @@ dependencies = {
 build = {
    type = "builtin",
    modules = {
-      ["kong.plugins.safeline.handler"] = "kong/plugins/safeline/handler.lua",
-      ["kong.plugins.safeline.schema"] = "kong/plugins/safeline/schema.lua"
+      ["kong.plugins.hitechcloud_vcwaf.handler"] = "kong/plugins/hitechcloud-vcwaf/handler.lua",
+      ["kong.plugins.hitechcloud_vcwaf.schema"] = "kong/plugins/hitechcloud-vcwaf/schema.lua"
    }
 }
