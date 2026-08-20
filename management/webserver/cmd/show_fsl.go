@@ -1,8 +1,8 @@
 package cmd
 
 import (
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/database"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/fvm"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/fvm"
 )
 
 func ShowFSL() (string, error) {

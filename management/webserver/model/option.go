@@ -7,12 +7,12 @@ import (
 
 	"gorm.io/gorm/clause"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/config"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/constants"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/database"
-	"chaitin.cn/patronus/safeline-2/management/webserver/utils"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
 )
 
 type Options struct {
@@ -40,7 +40,7 @@ func NotifyInstallation(machineId string) {
 		Telemetry: pkg.TelemetryInfo{
 			Id: constants.TelemetryId,
 		},
-		Safeline: pkg.SafelineInfo{
+		Safeline: pkg.HiTechCloudVCwAFInfo{
 			Id:      machineId,
 			Type:    constants.Installation,
 			Version: constants.Version,

@@ -6,9 +6,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/api/response"
-	"chaitin.cn/patronus/safeline-2/management/webserver/model"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/database"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api/response"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
 )
 
 func GetDashboardCounts(c *gin.Context) {

@@ -7,7 +7,7 @@ The detection engine of HiTechCloud vCWAF provides services by default via Unix 
 
 1.Navigate to the configuration directory of the HiTechCloud vCWAF detection engine:
 ```shell
-cd /data/safeline/resources/detector/
+cd /data/hitechcloud-vcwaf/resources/detector/
 ```
 2.Open the `detector.yml` file in a text editor. Modify the bind configuration from Unix socket to TCP by adding the following settings:
 ```yaml
@@ -18,7 +18,7 @@ These configuration values will override the default settings in the container, 
 
 3.Next, map the container's port 8000 to the host machine. First, navigate to the HiTechCloud vCWAF installation directory:
 ```shell
-cd /data/safeline
+cd /data/hitechcloud-vcwaf
 ```
 
 4.Open the compose.yaml file in a text editor and add the ports field to the detector container to expose port 8000:
@@ -30,7 +30,7 @@ detect:
 ...
 ```
 
-5.Save the changes and restart SafeLine with the following commands:
+5.Save the changes and restart HiTechCloud vCWAF with the following commands:
 ```shell
 docker-compose down
 docker-compose up -d
@@ -63,8 +63,8 @@ The following declaration (given here in YAML) defines a plugin:
 
 experimental:
   plugins:
-    safeline:
-      moduleName: github.com/chaitin/traefik-safeline
+    hitechcloud-vcwaf:
+      moduleName: github.com/hitechcloud-vietnam/traefik-hitechcloud-vcwaf
       version: v1.0.0
 ```
 
@@ -92,6 +92,6 @@ http:
   middlewares:
     chaitin:
       plugin:
-        safeline:
-          addr: safeline-detector.safeline:8000 # Safeline detection engine address
+        hitechcloud-vcwaf:
+          addr: hitechcloud-vcwaf-detector.hitechcloud-vcwaf:8000 # Safeline detection engine address
 ```

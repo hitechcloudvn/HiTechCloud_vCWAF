@@ -1,8 +1,8 @@
 package cmd
 
 import (
-	"chaitin.cn/patronus/safeline-2/management/webserver/model"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/database"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
 )
 
 func ResetUser(username string) {

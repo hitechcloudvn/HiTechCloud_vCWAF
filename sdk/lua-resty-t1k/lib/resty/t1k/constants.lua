@@ -23,7 +23,7 @@ t.NGX_HTTP_HEADER_PREFIX = "http_"
 
 t.BLOCK_CONTENT_TYPE = "application/json"
 t.BLOCK_CONTENT_FORMAT = [[
-{"code": %s, "success":false, "message": "blocked by Chaitin SafeLine Web Application Firewall", "event_id": "%s"}]]
+{"code": %s, "success":false, "message": "blocked by HiTechCloud vCWAF Web Application Firewall", "event_id": "%s"}]]
 
 t.UNIX_SOCK_PREFIX = "unix:"
 

@@ -86,8 +86,8 @@ func Load(path string) error {
 	}
 
 	if config.API != nil {
-		config.API.BaseURL = getEnvString("SAFELINE_ADDRESS", config.API.BaseURL)
-		config.API.Token = getEnvString("SAFELINE_API_TOKEN", config.API.Token)
+		config.API.BaseURL = getEnvString("HITECHCLOUD_VCwAF_ADDRESS", config.API.BaseURL)
+		config.API.Token = getEnvString("HITECHCLOUD_VCwAF_API_TOKEN", config.API.Token)
 	}
 
 	return nil

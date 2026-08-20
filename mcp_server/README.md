@@ -32,9 +32,9 @@ HiTechCloud vCWAF MCP Server is an implementation of the [Model Context Protocol
 |---------|------|--------|-----|
 | LISTEN_PORT | Service listening port | 5678 | No |
 | LISTEN_ADDRESS | Service listening address | 0.0.0.0 | No |
-| SAFELINE_SECRET | SSE server secret | - | No |
-| SAFELINE_ADDRESS | HiTechCloud vCWAF API address | - | Yes |
-| SAFELINE_API_TOKEN | HiTechCloud vCWAF API authentication token | - | Yes |
+| HITECHCLOUD_VCwAF_SECRET | SSE server secret | - | No |
+| HITECHCLOUD_VCwAF_ADDRESS | HiTechCloud vCWAF API address | - | Yes |
+| HITECHCLOUD_VCwAF_API_TOKEN | HiTechCloud vCWAF API authentication token | - | Yes |
 
 ### Using Docker
 
@@ -44,8 +44,8 @@ HiTechCloud vCWAF MCP Server is an implementation of the [Model Context Protocol
 docker run -d \
   --name hitechcloud-vcwaf-mcp \
   -p 5678:5678 \
-  -e SAFELINE_API_TOKEN="your_api_token" \
-  -e SAFELINE_ADDRESS="https://your.safeline.com" \
+  -e HITECHCLOUD_VCwAF_API_TOKEN="your_api_token" \
+  -e HITECHCLOUD_VCwAF_ADDRESS="https://your.hitechcloud-vcwaf.com" \
   -e LISTEN_PORT=5678 \
   -e LISTEN_ADDRESS="0.0.0.0" \
   hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:latest
@@ -68,8 +68,8 @@ cd hitechcloud-vcwaf-mcp
 #     ports:
 #       - "5678:5678"
 #     environment:
-#       - SAFELINE_API_TOKEN=your_api_token
-#       - SAFELINE_ADDRESS=https://your.safeline.com
+#       - HITECHCLOUD_VCwAF_API_TOKEN=your_api_token
+#       - HITECHCLOUD_VCwAF_ADDRESS=https://your.hitechcloud-vcwaf.com
 #       - LISTEN_PORT=5678
 #       - LISTEN_ADDRESS=0.0.0.0
 

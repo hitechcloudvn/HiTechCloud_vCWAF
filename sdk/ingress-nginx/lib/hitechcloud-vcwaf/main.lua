@@ -5,20 +5,20 @@ local ngx = ngx
 local fmt = string.format
 
 local blocked_message = [[{"code": %s, "success":false, ]] ..
-        [["message": "blocked by Chaitin SafeLine Web Application Firewall", "event_id": "%s"}]]
+        [["message": "blocked by HiTechCloud vCWAF Web Application Firewall", "event_id": "%s"}]]
 
 local _M = {}
 
-local mode = os.getenv("SAFELINE_MODE")
-local host = os.getenv("SAFELINE_HOST")
-local port = os.getenv("SAFELINE_PORT")
-local connect_timeout = os.getenv("SAFELINE_CONNECT_TIMEOUT")
-local send_timeout = os.getenv("SAFELINE_SEND_TIMEOUT")
-local read_timeout = os.getenv("SAFELINE_READ_TIMEOUT")
-local req_body_size = os.getenv("SAFELINE_REQ_BODY_SIZE")
-local keepalive_size = os.getenv("SAFELINE_KEEPALIVE_SIZE")
-local keepalive_timeout = os.getenv("SAFELINE_KEEPALIVE_TIMEOUT")
-local remote_addr = os.getenv("SAFELINE_REMOTE_ADDR")
+local mode = os.getenv("HITECHCLOUD_VCwAF_MODE")
+local host = os.getenv("HITECHCLOUD_VCwAF_HOST")
+local port = os.getenv("HITECHCLOUD_VCwAF_PORT")
+local connect_timeout = os.getenv("HITECHCLOUD_VCwAF_CONNECT_TIMEOUT")
+local send_timeout = os.getenv("HITECHCLOUD_VCwAF_SEND_TIMEOUT")
+local read_timeout = os.getenv("HITECHCLOUD_VCwAF_READ_TIMEOUT")
+local req_body_size = os.getenv("HITECHCLOUD_VCwAF_REQ_BODY_SIZE")
+local keepalive_size = os.getenv("HITECHCLOUD_VCwAF_KEEPALIVE_SIZE")
+local keepalive_timeout = os.getenv("HITECHCLOUD_VCwAF_KEEPALIVE_TIMEOUT")
+local remote_addr = os.getenv("HITECHCLOUD_VCwAF_REMOTE_ADDR")
 
 local function get_conf()
     local t = {
@@ -39,7 +39,7 @@ end
 function _M.rewrite()
     local t = get_conf()
     if not t.host then
-        ngx.log(ngx.ERR, "safeline host is required")
+        ngx.log(ngx.ERR, "hitechcloud-vcwaf host is required")
         return
     end
     local ok, err, result = t1k.do_access(t, false)
@@ -50,7 +50,7 @@ function _M.rewrite()
     if result then
         if result.action == t1k_constants.ACTION_BLOCKED then
             local msg = fmt(blocked_message, result.status, result.event_id)
-            ngx.log(ngx.ERR, "blocked by safeline waf: ",msg)
+            ngx.log(ngx.ERR, "blocked by hitechcloud-vcwaf waf: ",msg)
             ngx.status = tonumber(result.status,10)
             ngx.say(msg)
             return ngx.exit(ngx.HTTP_OK)

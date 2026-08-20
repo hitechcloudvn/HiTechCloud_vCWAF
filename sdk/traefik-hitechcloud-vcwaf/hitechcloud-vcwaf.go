@@ -1,4 +1,4 @@
-package traefik_hitechcloud_vcwaf
+package traefik_safeline
 
 import (
 	"context"
@@ -28,8 +28,8 @@ func CreateConfig() *Config {
 	}
 }
 
-// HiTechCloudVCWAF a plugin.
-type HiTechCloudVCWAF struct {
+// Safeline a plugin.
+type Safeline struct {
 	next   http.Handler
 	server *t1k.Server
 	name   string
@@ -40,9 +40,9 @@ type HiTechCloudVCWAF struct {
 
 // New created a new plugin.
 func New(ctx context.Context, next http.Handler, config *Config, name string) (http.Handler, error) {
-	logger := log.New(os.Stdout, "hitechcloud-vcwaf", log.LstdFlags)
+	logger := log.New(os.Stdout, "safeline", log.LstdFlags)
 	logger.Printf("config: %+v", config)
-	return &HiTechCloudVCWAF{
+	return &Safeline{
 		next:   next,
 		name:   name,
 		config: config,
@@ -50,7 +50,7 @@ func New(ctx context.Context, next http.Handler, config *Config, name string) (h
 	}, nil
 }
 
-func (s *HiTechCloudVCWAF) initServer() error {
+func (s *Safeline) initServer() error {
 	if s.server != nil {
 		return nil
 	}
@@ -66,7 +66,7 @@ func (s *HiTechCloudVCWAF) initServer() error {
 	return nil
 }
 
-func (s *HiTechCloudVCWAF) ServeHTTP(rw http.ResponseWriter, req *http.Request) {
+func (s *Safeline) ServeHTTP(rw http.ResponseWriter, req *http.Request) {
 	defer func() {
 		if r := recover(); r != nil {
 			s.logger.Printf("panic: %s", r)
@@ -77,7 +77,7 @@ func (s *HiTechCloudVCWAF) ServeHTTP(rw http.ResponseWriter, req *http.Request) 
 		s.next.ServeHTTP(rw, req)
 		return
 	}
-	rw.Header().Set("X-HiTechCloud-VCwAF-waf", "hitechcloud-vcwaf")
+	rw.Header().Set("X-Chaitin-waf", "safeline")
 	result, err := s.server.DetectHttpRequest(req)
 	if err != nil {
 		s.logger.Printf("error in detection: \n%+v\n", err)
@@ -86,7 +86,7 @@ func (s *HiTechCloudVCWAF) ServeHTTP(rw http.ResponseWriter, req *http.Request) 
 	}
 	if result.Blocked() {
 		rw.WriteHeader(result.StatusCode())
-		msg := fmt.Sprintf(`{"code": %d, "success":false, "message": "blocked by HiTechCloud vCWAF Web Application Firewall", "event_id": "%s"}`,
+		msg := fmt.Sprintf(`{"code": %d, "success":false, "message": "blocked by Chaitin SafeLine Web Application Firewall", "event_id": "%s"}`,
 			result.StatusCode(),
 			result.EventID(),
 		)
@@ -95,5 +95,5 @@ func (s *HiTechCloudVCWAF) ServeHTTP(rw http.ResponseWriter, req *http.Request) 
 	}
 	s.next.ServeHTTP(rw, req)
 	//rw.WriteHeader(http.StatusForbidden)
-	//_, _ = rw.Write([]byte("Inject by hitechcloud-vcwaf\n"))
+	//_, _ = rw.Write([]byte("Inject by safeline\n"))
 }

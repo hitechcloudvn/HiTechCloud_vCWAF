@@ -7,10 +7,10 @@ import (
 	"net/http"
 	"time"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/utils"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/config"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/constants"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
 )
 
 // SpecUpdatePolicy http://www.quartz-scheduler.org/documentation/quartz-2.3.0/tutorials/tutorial-lesson-06.html

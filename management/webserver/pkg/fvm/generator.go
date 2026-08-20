@@ -7,14 +7,14 @@ import (
 
 	"gorm.io/gorm"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/database"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/config"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
 
 	"chaitin.cn/dev/go/errors"
 	"chaitin.cn/dev/go/log"
-	"chaitin.cn/patronus/safeline-2/management/webserver/model"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/fvm/fsl"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/fvm/fsl"
 )
 
 const (

@@ -12,10 +12,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/model"
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/pkg/ngcmd"
-	pb "chaitin.cn/patronus/safeline-2/management/tcontrollerd/proto/website"
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/utils"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/model"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/ngcmd"
+	pb "hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/proto/website"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/utils"
 )
 
 const (

@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"time"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/constants"
-	"chaitin.cn/patronus/safeline-2/management/webserver/utils"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
 )
 
 type WebsiteResult struct {
@@ -20,7 +20,7 @@ type TelemetryInfo struct {
 	Id string `json:"id"`
 }
 
-type SafelineInfo struct {
+type HiTechCloudVCwAFInfo struct {
 	Id string `json:"id"`
 
 	Type    string `json:"type"`
@@ -40,7 +40,7 @@ type SafelineInfo struct {
 
 type TelemetryRequest struct {
 	Telemetry TelemetryInfo `json:"telemetry"`
-	Safeline  SafelineInfo  `json:"safeline"`
+	Safeline  HiTechCloudVCwAFInfo  `json:"hitechcloud-vcwaf"`
 }
 
 func GetUploadTimestamp() string {

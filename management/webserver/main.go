@@ -13,17 +13,17 @@ import (
 	"github.com/gin-contrib/sessions/cookie"
 	"github.com/gin-gonic/gin"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/api"
-	"chaitin.cn/patronus/safeline-2/management/webserver/cmd"
-	"chaitin.cn/patronus/safeline-2/management/webserver/middleware"
-	"chaitin.cn/patronus/safeline-2/management/webserver/model"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/config"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/constants"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/cron"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/database"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/fvm"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/log"
-	"chaitin.cn/patronus/safeline-2/management/webserver/rpc"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/cmd"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/middleware"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/cron"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/fvm"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/log"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/rpc"
 )
 
 var (

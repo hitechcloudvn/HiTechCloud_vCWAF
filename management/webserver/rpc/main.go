@@ -8,8 +8,8 @@ import (
 
 	"chaitin.cn/dev/go/errors"
 	"chaitin.cn/dev/go/log"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/config"
-	pb "chaitin.cn/patronus/safeline-2/management/webserver/proto/website"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
+	pb "hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/proto/website"
 )
 
 const (

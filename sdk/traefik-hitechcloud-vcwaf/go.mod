@@ -1,4 +1,4 @@
-module github.com/hitechcloud-vietnam/traefik-hitechcloud-vcwaf
+module github.com/chaitin/traefik-safeline
 
 go 1.17
 

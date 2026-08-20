@@ -10,13 +10,13 @@ import (
 	"syscall"
 	"time"
 
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/controller"
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/pkg/cron"
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/pkg/ngcmd"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/controller"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/cron"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/ngcmd"
 
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/pkg/config"
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/pkg/constants"
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/pkg/log"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/config"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/constants"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/log"
 )
 
 var (

@@ -1,4 +1,4 @@
-module chaitin.cn/patronus/safeline-2/management/webserver
+module hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver
 
 go 1.21
 

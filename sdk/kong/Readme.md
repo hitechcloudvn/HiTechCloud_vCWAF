@@ -6,7 +6,7 @@ The detection engine of HiTechCloud vCWAF provides services by default via Unix 
 
 1.Navigate to the configuration directory of the HiTechCloud vCWAF detection engine:
 ```shell
-cd /data/safeline/resources/detector/
+cd /data/hitechcloud-vcwaf/resources/detector/
 ```
 2.Open the `detector.yml` file in a text editor. Modify the bind configuration from Unix socket to TCP by adding the following settings:
 ```yaml
@@ -17,7 +17,7 @@ These configuration values will override the default settings in the container, 
 
 3.Next, map the container's port 8000 to the host machine. First, navigate to the HiTechCloud vCWAF installation directory:
 ```shell
-cd /data/safeline
+cd /data/hitechcloud-vcwaf
 ```
 
 4.Open the compose.yaml file in a text editor and add the ports field to the detector container to expose port 8000:
@@ -49,12 +49,12 @@ You can add the plugin to your API by making the following request:
 ```shell
 # if your detector is running on tcp port
 $ curl -X POST http://kong:8001/services/{name}/plugins \
-    --data "name=safeline" \
+    --data "name=hitechcloud-vcwaf" \
     --data "config.host=your_detector_host" \
     --data "config.port=your_detector_port"
 # if your detector is running on unix socket
 $ curl -X POST http://kong:8001/services/{name}/plugins \
-    --data "name=safeline" \
+    --data "name=hitechcloud-vcwaf" \
     --data "config.host=unix:/path/to/your/unix/socket"
 ```
 

@@ -5,8 +5,8 @@ import (
 	"encoding/hex"
 	"io/ioutil"
 
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/pkg/constants"
-	"chaitin.cn/patronus/safeline-2/management/tcontrollerd/utils"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/constants"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/utils"
 )
 
 const (

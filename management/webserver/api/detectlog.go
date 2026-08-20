@@ -10,18 +10,18 @@ import (
 
 	"chaitin.cn/dev/go/errors"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg"
 
 	"github.com/gin-gonic/gin"
 
 	"chaitin.cn/dev/go/log"
 
-	"chaitin.cn/patronus/safeline-2/management/webserver/api/response"
-	"chaitin.cn/patronus/safeline-2/management/webserver/model"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/config"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/constants"
-	"chaitin.cn/patronus/safeline-2/management/webserver/pkg/database"
-	"chaitin.cn/patronus/safeline-2/management/webserver/utils"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api/response"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
 )
 
 type (
@@ -38,11 +38,11 @@ type (
 			Id string `json:"id"`
 		} `json:"telemetry"`
 
-		Safeline struct {
+		HiTechCloudVCwAF struct {
 			Id        string          `json:"id"`
 			Type      string          `json:"type"`
 			DetectLog model.DetectLog `json:"detect_log"`
-		} `json:"safeline"`
+		} `json:"hitechcloud-vcwaf"`
 	}
 )
 
@@ -151,9 +151,9 @@ func PostFalsePositives(c *gin.Context) {
 
 	var jsonData telemetryFalsePositives
 	jsonData.Telemetry.Id = constants.TelemetryId
-	jsonData.Safeline.Id = option.Value
-	jsonData.Safeline.Type = constants.FalsePositives
-	jsonData.Safeline.DetectLog = *detectLog
+	jsonData.HiTechCloudVCwAF.Id = option.Value
+	jsonData.HiTechCloudVCwAF.Type = constants.FalsePositives
+	jsonData.HiTechCloudVCwAF.DetectLog = *detectLog
 
 	data, err := json.Marshal(jsonData)
 	if err != nil {

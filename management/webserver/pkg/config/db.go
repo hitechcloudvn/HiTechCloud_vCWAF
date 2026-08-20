@@ -15,7 +15,7 @@ type DBConfig struct {
 
 func DefaultDBConfig() DBConfig {
 	return DBConfig{
-		URL:     "postgres://safeline-ce:safeline-ce@127.0.0.1/safeline-ce",
+		URL:     "postgres://hitechcloud-vcwaf-ce:hitechcloud-vcwaf-ce@127.0.0.1/hitechcloud-vcwaf-ce",
 		LogSQL:  false,
 		SSLMode: false,
 	}

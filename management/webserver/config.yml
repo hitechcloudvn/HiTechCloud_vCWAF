@@ -6,7 +6,7 @@ server:
   listen_addr: :9001
   dev_mode: true
 db:
-  url: postgres://safeline-ce:safeline-ce@127.0.0.1/safeline-ce
+  url: postgres://hitechcloud-vcwaf-ce:hitechcloud-vcwaf-ce@127.0.0.1/hitechcloud-vcwaf-ce
   log_sql: false
 detector:
   addr: ""

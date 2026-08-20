@@ -7,7 +7,7 @@ The detection engine of HiTechCloud vCWAF provides services by default via Unix 
 
 1.Navigate to the configuration directory of the HiTechCloud vCWAF detection engine:
 ```shell
-cd /data/safeline/resources/detector/
+cd /data/hitechcloud-vcwaf/resources/detector/
 ```
 2.Open the `detector.yml` file in a text editor. Modify the bind configuration from Unix socket to TCP by adding the following settings:
 ```yaml
@@ -18,7 +18,7 @@ These configuration values will override the default settings in the container, 
 
 3.Next, map the container's port 8000 to the host machine. First, navigate to the HiTechCloud vCWAF installation directory:
 ```shell
-cd /data/safeline
+cd /data/hitechcloud-vcwaf
 ```
 
 4.Open the compose.yaml file in a text editor and add the ports field to the detector container to expose port 8000:
@@ -61,7 +61,7 @@ RUN wget https://luarocks.org/releases/luarocks-3.11.0.tar.gz && \
     rm -rf luarocks-3.11.0 luarocks-3.11.0.tar.gz
 
 RUN luarocks install ingress-nginx-hitechcloud-vcwaf && \
-    ln -s /usr/local/share/lua/5.1/safeline /etc/nginx/lua/plugins/safeline
+    ln -s /usr/local/share/lua/5.1/hitechcloud-vcwaf /etc/nginx/lua/plugins/hitechcloud-vcwaf
 
 USER www-data
 ```
@@ -78,7 +78,7 @@ use a ConfigMap to configure the plugin
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: safeline
+  name: hitechcloud-vcwaf
   namespace: default
 data:
   host: "YOUR_DETECTOR_HOST"
@@ -87,20 +87,20 @@ data:
 
 ### Step 3: Configure the ingress-controller
 
-inject env `SAFELINE_HOST` and `SAFELINE_PORT` to the ingress-controller deployment
+inject env `HITECHCLOUD_VCwAF_HOST` and `HITECHCLOUD_VCwAF_PORT` to the ingress-controller deployment
 
 ```yaml
 ...
 env:
-  - name: SAFELINE_HOST
+  - name: HITECHCLOUD_VCwAF_HOST
     valueFrom:
       configMapKeyRef:
-        name: safeline
+        name: hitechcloud-vcwaf
         key: host
-  - name: SAFELINE_PORT
+  - name: HITECHCLOUD_VCwAF_PORT
     valueFrom:
       configMapKeyRef:
-        name: safeline
+        name: hitechcloud-vcwaf
         key: port
 ...
 
@@ -108,13 +108,13 @@ env:
 
 ### Step 3: Enable the plugin
 
-enable safeline plugin in configmap
+enable hitechcloud-vcwaf plugin in configmap
 
 ```yaml
 apiVersion: v1
 data:
   allow-snippet-annotations: "false"
-  plugins: "safeline"
+  plugins: "hitechcloud-vcwaf"
 kind: ConfigMap
 metadata:
   name: ingress-nginx-controller
@@ -134,5 +134,5 @@ curl -X POST http://localhost/ -d "select * from users where id=1 or 1=1"
 
 you should get a 403 response.
 ```bash
-{"code": 403, "success":false, "message": "blocked by Chaitin SafeLine Web Application Firewall", "event_id": "b53eb5b95796475699c52a019abb8e6a"}
+{"code": 403, "success":false, "message": "blocked by HiTechCloud vCWAF Web Application Firewall", "event_id": "b53eb5b95796475699c52a019abb8e6a"}
 ```
