@@ -236,7 +236,7 @@ func MakeRunResult(w fyne.Window, r *Result) fyne.CanvasObject {
 func MakeRunForm(w fyne.Window, outputCh chan string, resultCh chan *worker.Result, initResult func()) fyne.CanvasObject {
 	// website url
 	target := widget.NewEntry()
-	target.SetText("https://demo.waf-ce.chaitin.cn")
+	target.SetText("https://hitechwaf.vn")
 	target.Validator = validation.NewRegexp(`^https?://`, "必须以http或https开头")
 	// concurrent workers
 	workers := widget.NewEntry()

@@ -60,7 +60,7 @@ its core capabilities include:
 | ------------------------------------------------- | ------------------------------------------------- | 
 | <img src="./images/screenshot-3.png" width=370 /> | <img src="./images/screenshot-4.png" width=370 /> | 
 
-Get [Live Demo](https://demo.waf.chaitin.com:9443/)
+Get [Live Demo](https://demo.hitechwaf.vn:9443/)
 
 ## 🔥 FEATURES
 
@@ -91,15 +91,15 @@ List of the main features as follows:
 ## 🚀 Quickstart
 
 > [!WARNING]
-> 中国大陆用户安装国际版可能会导致无法连接云服务，请查看 [中文版安装文档](https://docs.waf-ce.chaitin.cn/zh/%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97/%E5%AE%89%E8%A3%85%E9%9B%B7%E6%B1%A0)
+> 中国大陆用户安装国际版可能会导致无法连接云服务，请查看 [中文版安装文档](https://docs.hitechwaf.vn/zh/%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97/%E5%AE%89%E8%A3%85%E9%9B%B7%E6%B1%A0)
 
 #### 📦 Installing
 
-Information on how to install HiTechCloud vCWAF can be found in the [Install Guide](https://docs.waf.chaitin.com/en/GetStarted/Deploy)
+Information on how to install HiTechCloud vCWAF can be found in the [Install Guide](https://docs.hitechwaf.vn/en/GetStarted/Deploy)
 
 #### ⚙️ Protecting Web Apps
 
-to see [Configuration](https://docs.waf.chaitin.com/en/GetStarted/AddApplication)
+to see [Configuration](https://docs.hitechwaf.vn/en/GetStarted/AddApplication)
 
 ## 📋 More Informations
 
@@ -117,16 +117,15 @@ to see [Configuration](https://docs.waf.chaitin.com/en/GetStarted/AddApplication
 
 Yes, HiTechCloud vCWAF is production-ready.
 
-- Over [400,000 installations worldwide](https://cyberpress.org/safeline-waf-reaches-400000-global-deployments/)
+- Over 400,000 installations worldwide
 - Protecting over 1,000,000 Websites
 - Handling over 30,000,000,000 HTTP Requests Daily
 
 #### 🌟 Community Recognition
 
 - Rated **10.0/10** by [HelloGitHub](https://hellogithub.com/en/repository/0d07cfe266af4c25ba3eadf2c3d06f50)
-- Listed in [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted-data/blob/master/software/safeline.yml)
-- Featured on [Product Hunt](https://www.producthunt.com/products/safeline-waf/launches/safeline-waf)
-- Recognized by [Cyber Press](https://cyberpress.org/safeline-waf-reaches-400000-global-deployments/) as the most popular open-source web firewall on GitHub
+- Listed in [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
+- Recognized as the most popular open-source web firewall on GitHub
 
 #### 🔌 Ecosystem Integrations
 
@@ -146,13 +145,13 @@ Several contact options exist for our community, the primary one being Discord. 
 
 <p align="left">
   <a target="_blank" href="https://discord.gg/SVnZGzHFvn"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white"></a> &nbsp;
-  <a target="_blank" href="https://x.com/safeline_waf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a> &nbsp;
+  <a target="_blank" href="https://x.com/hitechcloud_vcwf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a> &nbsp;
   <a target="_blank" href="/images/wechat.png"><img src="https://img.shields.io/badge/WeChat-07C160?style=flat&logo=wechat&logoColor=white"></a>
 </p>
 
 #### 💪 PRO Edition
 
-HiTechCloud vCWAF PRO is now available! [Explore plans and pricing](https://cyberserval.tech/landing/safeline#safeline-price) or [start a 7-day trial](https://safeline.app.cyberserval.tech/).
+HiTechCloud vCWAF PRO is now available! Contact us for plans and pricing.
 
 #### 📝 License
 

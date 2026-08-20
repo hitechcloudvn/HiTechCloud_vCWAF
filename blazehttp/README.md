@@ -50,9 +50,9 @@ Connection: close
 
 ## 测试效果
 
-### [CloudFlare](https://www.cloudflare.com/) vs [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) vs [雷池](https://waf.chaitin.cn)
+### [CloudFlare](https://www.cloudflare.com/) vs [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) vs [HiTechCloud vCWAF](https://hitechwaf.vn)
 
-| 指标 | CloudFlare，免费版本 | ModSecurity，PARANOIA级别1 | ModSecurity，PARANOIA级别4 | SafeLine，免费版本，平衡模式 | SafeLine，免费版本，严格模式 |
+| 指标 | CloudFlare，免费版本 | ModSecurity，PARANOIA级别1 | ModSecurity，PARANOIA级别4 | HiTechCloud vCWAF，免费版本，平衡模式 | HiTechCloud vCWAF，免费版本，严格模式 |
 | --- | --- | --- | --- | --- | --- |
 | 总样本数量 | 33669 | 33669 | 33669 | 33669 | 33669 |
 | 成功 | 33350 | 33669 | 33669 | 33669 | 33669 |

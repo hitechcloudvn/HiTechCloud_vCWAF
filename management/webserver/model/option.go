@@ -40,7 +40,7 @@ func NotifyInstallation(machineId string) {
 		Telemetry: pkg.TelemetryInfo{
 			Id: constants.TelemetryId,
 		},
-		Safeline: pkg.HiTechCloudVCwAFInfo{
+		HiTechCloudVCwAF: pkg.HiTechCloudVCwAFInfo{
 			Id:      machineId,
 			Type:    constants.Installation,
 			Version: constants.Version,

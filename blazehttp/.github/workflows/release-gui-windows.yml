@@ -26,7 +26,7 @@ jobs:
         run: go install github.com/fyne-io/fyne-cross@latest
 
       - name: build windows
-        run: fyne-cross windows -app-id cn.chaitin.blazehttp -arch="amd64,arm64" ./gui
+        run: fyne-cross windows -app-id com.hitechcloud.blazehttp -arch="amd64,arm64" ./gui
 
       - name: Normalise version tag
         id: normalise_version

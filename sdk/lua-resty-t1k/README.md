@@ -1,8 +1,8 @@
 # lua-resty-t1k
 
 [![LuaRocks](https://img.shields.io/luarocks/v/blaisewang/lua-resty-t1k?style=flat-square)](https://luarocks.org/modules/blaisewang/lua-resty-t1k)
-[![Releases](https://img.shields.io/github/v/release/chaitin/lua-resty-t1k?style=flat-square)](https://github.com/chaitin/lua-resty-t1k/releases)
-[![License](https://img.shields.io/github/license/chaitin/lua-resty-t1k?color=ff69b4&style=flat-square)](https://github.com/chaitin/lua-resty-t1k/blob/main/LICENSE)
+[![Releases](https://img.shields.io/github/v/release/hitechcloud-vietnam/lua-resty-t1k?style=flat-square)](https://github.com/hitechcloud-vietnam/lua-resty-t1k/releases)
+[![License](https://img.shields.io/github/license/hitechcloud-vietnam/lua-resty-t1k?color=ff69b4&style=flat-square)](https://github.com/hitechcloud-vietnam/lua-resty-t1k/blob/main/LICENSE)
 
 ## Name
 
@@ -12,7 +12,7 @@ Lua implementation of the T1K protocol for [hitechcloud-vietnam/HiTechCloud_vCWA
 
 Production ready.
 
-[![Test](https://img.shields.io/github/actions/workflow/status/chaitin/lua-resty-t1k/test.yml?logo=github&style=flat-square)](https://github.com/chaitin/lua-resty-t1k/actions)
+[![Test](https://img.shields.io/github/actions/workflow/status/hitechcloud-vietnam/lua-resty-t1k/test.yml?logo=github&style=flat-square)](https://github.com/hitechcloud-vietnam/lua-resty-t1k/actions)
 
 ## Installation
 
@@ -61,7 +61,7 @@ location / {
 
 ## Lua Resty T1K vs. C T1K
 
-[C T1K](https://t1k.chaitin.com/), as part of HiTechCloud vCWAF's enterprise edition, is a deployment mode crafted in C language for enhanced performance.
+[C T1K](https://t1k.hitechwaf.vn/), as part of HiTechCloud vCWAF's enterprise edition, is a deployment mode crafted in C language for enhanced performance.
 It is compatible with all versions of Nginx and does not require deployment via OpenResty (lua_nginx_module).
 
 |                       | Lua Resty T1K | C T1K |
@@ -73,4 +73,4 @@ It is compatible with all versions of Nginx and does not require deployment via 
 | Bot Protection        | ❌             | ✅     |
 | Proxy-side Statistics | ❌             | ✅     |
 
-&ast; APISIX implements health check functionality for the `chaitin-waf` plugin. For more information, please see the [chaitin-waf documentation](https://apisix.apache.org/docs/apisix/next/plugins/chaitin-waf/).
+&ast; APISIX implements health check functionality for the `hitechcloud-vcwaf` plugin. For more information, please see the [hitechcloud-vcwaf documentation](https://apisix.apache.org/docs/apisix/next/plugins/hitechcloud-vcwaf/).

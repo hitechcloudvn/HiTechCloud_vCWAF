@@ -3,13 +3,13 @@ local t1k_constants = require "resty.t1k.constants"
 
 local fmt = string.format
 
-local SafelineHandler = {
+local HiTechCloudVCWAFHandler = {
     VERSION = "0.0.1",
     PRIORITY = 1000
 }
 
 local blocked_message = [[{"code": %s, "success":false, ]] ..
-                            [["message": "blocked by Chaitin SafeLine Web Application Firewall", "event_id": "%s"}]]
+                            [["message": "blocked by HiTechCloud vCWAF Web Application Firewall", "event_id": "%s"}]]
 
 local function get_conf(conf)
     local t = {
@@ -27,7 +27,7 @@ local function get_conf(conf)
     return t
 end
 
-function SafelineHandler:access(conf)
+function HiTechCloudVCWAFHandler:access(conf)
     -- your custom code here
     local t = get_conf(conf)
     local ok, err, result = t1k.do_access(t, false)
@@ -37,11 +37,11 @@ function SafelineHandler:access(conf)
     if result and result.status then
         if result.action == t1k_constants.ACTION_BLOCKED then
             local msg = fmt(blocked_message, result.status, result.event_id)
-            kong.log.debug("blocked by safeline: ",msg)
+            kong.log.debug("blocked by hitechcloud-vcwaf: ",msg)
             return kong.response.exit(tonumber(result.status), msg)
         end
     end
 end
 
 
-return SafelineHandler
+return HiTechCloudVCWAFHandler

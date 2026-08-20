@@ -7,9 +7,9 @@
 </h4>
 
 <p align="center">
-  <a target="_blank" href="https://waf-ce.chaitin.cn/">🏠 官网</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://docs.waf-ce.chaitin.cn/">📖 文档</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://demo.waf-ce.chaitin.cn:9443/">🔍 演示环境</a> &nbsp; | &nbsp;
+  <a target="_blank" href="https://hitechwaf.vn/">🏠 官网</a> &nbsp; | &nbsp;
+  <a target="_blank" href="https://docs.hitechwaf.vn/">📖 文档</a> &nbsp; | &nbsp;
+  <a target="_blank" href="https://demo.hitechwaf.vn:9443/">🔍 演示环境</a> &nbsp; | &nbsp;
   <a target="_blank" href="/images/wechat.png">🙋‍♂️ 社区微信群</a> &nbsp; | &nbsp;
   <a target="_blank" href="https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF">国际版</a>
 </p>
@@ -58,7 +58,7 @@ HiTechCloud vCWAF，中文名 "雷池"，是一款简单好用, 效果突出的 
 | ------------------------------------------------- | ------------------------------------------------- | 
 | <img src="./images/screenshot-3.png" width=370 /> | <img src="./images/screenshot-4.png" width=370 /> | 
 
-查看 [演示环境](https://demo.waf-ce.chaitin.cn:9443/)
+查看 [演示环境](https://demo.hitechwaf.vn:9443/)
 
 ## 🔥 核心能力
 
@@ -90,11 +90,11 @@ HiTechCloud vCWAF，中文名 "雷池"，是一款简单好用, 效果突出的 
 
 #### 📦 安装
 
-查看 [安装雷池](https://docs.waf-ce.chaitin.cn/zh/%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97/%E5%AE%89%E8%A3%85%E9%9B%B7%E6%B1%A0)
+查看 [安装雷池](https://docs.hitechwaf.vn/zh/%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97/%E5%AE%89%E8%A3%85%E9%9B%B7%E6%B1%A0)
 
 #### ⚙️ 配置防护站点
 
-查看 [快速配置](https://docs.waf-ce.chaitin.cn/zh/%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97/%E5%BF%AB%E9%80%9F%E9%85%8D%E7%BD%AE)
+查看 [快速配置](https://docs.hitechwaf.vn/zh/%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97/%E5%BF%AB%E9%80%9F%E9%85%8D%E7%BD%AE)
 
 ## 📋 更多信息
 
@@ -112,15 +112,15 @@ HiTechCloud vCWAF，中文名 "雷池"，是一款简单好用, 效果突出的 
 
 是的，已经有不少用户将雷池投入生产使用，截至目前
 
-- [全球累计装机量已超过 40 万台](https://cyberpress.org/safeline-waf-reaches-400000-global-deployments/)
+- 全球累计装机量已超过 40 万台
 - 防护的网站数量超过 100 万个
 - 每天清洗 HTTP 请求超过 300 亿次
 
 #### 🌟 社区认可
 
 - 获得 [HelloGitHub](https://hellogithub.com/en/repository/0d07cfe266af4c25ba3eadf2c3d06f50) **10.0/10** 评分
-- 被 [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted-data/blob/master/software/safeline.yml) 收录
-- 被 [Cyber Press](https://cyberpress.org/safeline-waf-reaches-400000-global-deployments/) 评为 GitHub 上最受欢迎的开源 Web 应用防火墙
+- 被 [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) 收录
+- 被评为 GitHub 上最受欢迎的开源 Web 应用防火墙
 
 #### 🔌 生态集成
 
@@ -137,9 +137,9 @@ HiTechCloud vCWAF，中文名 "雷池"，是一款简单好用, 效果突出的 
 <p align="left">
   <a target="_blank" href="/images/wechat.png"><img src="https://img.shields.io/badge/WeChat-07C160?style=flat&logo=wechat&logoColor=white"></a>
   <a target="_blank" href="https://discord.gg/SVnZGzHFvn"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white"></a> &nbsp;
-  <a target="_blank" href="https://x.com/safeline_waf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a> &nbsp;
+  <a target="_blank" href="https://x.com/hitechcloud_vcwf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a> &nbsp;
 </p>
 
 #### 💪 专业版
 
-雷池专业版现已发布！查看 [社区版 vs 专业版](https://waf-ce.chaitin.cn/version)，选择适合你的版本。
+HiTechCloud vCWAF专业版现已发布！查看 [社区版 vs 专业版](https://hitechwaf.vn/version)，选择适合你的版本。

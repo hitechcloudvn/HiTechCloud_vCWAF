@@ -1,7 +1,7 @@
 local typedefs = require "kong.db.schema.typedefs"
 
 return {
-    name = "kong-safeline",
+    name = "kong-hitechcloud-vcwaf",
     fields = {{
         consumer = typedefs.no_consumer
     }, {

@@ -66,9 +66,9 @@ RUN luarocks install ingress-nginx-hitechcloud-vcwaf && \
 USER www-data
 ```
 
-way 2: Use the chaitin ingress-nginx-controller image.
+way 2: Use the hitechcloud ingress-nginx-controller image.
 
-replace image ingress-nginx-controller with `docker.io/chaitin/ingress-nginx-controller:v1.10.1` in your deployment.
+replace image ingress-nginx-controller with `docker.io/hitechcloud-vietnam/ingress-nginx-controller:v1.10.1` in your deployment.
 
 ### Step 2: Configure the plugin
 

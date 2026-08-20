@@ -451,7 +451,7 @@ BLUE    = 34
 CYAN    = 36
 
 INSTALL = False
-DOMAIN = 'waf-ce.chaitin.cn'
+DOMAIN = 'hitechwaf.vn'
 REQUEST_CTX = None
 LANG = 'zh'
 PRODUCT = ''
@@ -511,7 +511,7 @@ def init_global_config():
     args = parser.parse_args()
     if args.en:
         LANG = 'en'
-        DOMAIN = 'waf.chaitin.com'
+        DOMAIN = 'hitechwaf.vn'
         PRODUCT = 'HiTechCloud vCWAF WAF'
     else:
         PRODUCT = '雷池 WAF'
@@ -963,8 +963,8 @@ pull_failed_prefix = []
 
 def image_source():
     source = {
-        'https://registry-1.docker.io': 'chaitin',
-        "https://swr.cn-east-3.myhuaweicloud.com": 'swr.cn-east-3.myhuaweicloud.com/chaitin-hitechcloud-vcwaf'
+        'https://registry-1.docker.io': 'hitechcloud-vietnam',
+        "https://swr.cn-east-3.myhuaweicloud.com": 'swr.cn-east-3.myhuaweicloud.com/hitechcloud-vcwaf'
     }
 
     min_delay = -1

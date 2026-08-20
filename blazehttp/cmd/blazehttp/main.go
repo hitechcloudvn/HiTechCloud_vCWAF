@@ -43,7 +43,7 @@ func init() {
 	flag.BoolVar(&requestPerSession, "rps", true, "send request per session")
 	flag.Parse()
 	if url, err := url.Parse(target); err != nil || url.Scheme == "" || url.Host == "" {
-		fmt.Println("invalid target url, example: http://chaitin.com:9443")
+		fmt.Println("invalid target url, example: http://hitechwaf.vn:9443")
 		os.Exit(1)
 	}
 }

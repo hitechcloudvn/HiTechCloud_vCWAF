@@ -27,8 +27,8 @@ jobs:
 
       - name: build macos
         run: |
-          GOARCH=amd64 fyne package --appID com.chaitin.blazehttp --name blazehttp_amd64 --src ./gui/ --os darwin -icon ../Icon.png  
-          GOARCH=arm64 fyne package --appID com.chaitin.blazehttp --name blazehttp_arm64 --src ./gui/ --os darwin -icon ../Icon.png  
+          GOARCH=amd64 fyne package --appID com.hitechcloud.blazehttp --name blazehttp_amd64 --src ./gui/ --os darwin -icon ../Icon.png  
+          GOARCH=arm64 fyne package --appID com.hitechcloud.blazehttp --name blazehttp_arm64 --src ./gui/ --os darwin -icon ../Icon.png  
 
 
       - name: Normalise version tag

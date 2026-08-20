@@ -4,5 +4,5 @@ contact_links:
     url: https://hitechwaf.vn/
     about: Get feature descriptions, technical documentation, and more information.
   - name: Bypass feedback
-    url: https://stack.hitechwaf.vn/security-challenge/safeline/index
+    url: https://stack.hitechwaf.vn/security-challenge/hitechcloud-vcwaf/index
     about: Details regarding WAF bypasses can be submitted to the CT Stack security challenge.

@@ -57,7 +57,7 @@ rm -r artifacts/
 
 ```shell
 cd management/
-docker run -it --rm -w="/mnt" --mount type=bind,source="$(pwd)",target=/mnt chaitin.cn/ci/golang:1.18 bash
+docker run -it --rm -w="/mnt" --mount type=bind,source="$(pwd)",target=/mnt golang:1.18 bash
 cp webserver/submodule/libfvm.so /usr/lib/
 make build-webserver
 ```

@@ -50,9 +50,9 @@ Connection: close
 
 ## Testing Effectiveness
 
-### [CloudFlare](https://www.cloudflare.com/) vs [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) vs [SafeLine](https://waf.chaitin.com/)
+### [CloudFlare](https://www.cloudflare.com/) vs [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) vs [HiTechCloud vCWAF](https://hitechwaf.vn)
 
-| Metric | CloudFlare, Free Version | ModSecurity, PARANOIA Level 1 | ModSecurity,  PARANOIA Level 4 | SafeLine, Free Version, Balance Mode | SafeLine, Free Version, Strict Mode |
+| Metric | CloudFlare, Free Version | ModSecurity, PARANOIA Level 1 | ModSecurity,  PARANOIA Level 4 | HiTechCloud vCWAF, Free Version, Balance Mode | HiTechCloud vCWAF, Free Version, Strict Mode |
 | --- | --- | --- | --- | --- | --- |
 | Total Samples | 33669 | 33669 | 33669 | 33669 | 33669 |
 | Successful | 33350 | 33669 | 33669 | 33669 | 33669 |

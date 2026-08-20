@@ -10,7 +10,7 @@ import (
 func TestRequest(t *testing.T) {
 	s := `
 GET /123 HTTP/1.1
-Host: skynet.chaitin.net
+Host: test.hitechwaf.vn
 Cookie: fake cookie
 
 `
@@ -20,8 +20,8 @@ Cookie: fake cookie
 	if err != nil {
 		t.Errorf("request read error: %s", err)
 	}
-	if !strings.EqualFold(req.GetHeader("Host"), "skynet.chaitin.net") {
-		t.Errorf("want get Host: [%s], got: [%s]", "skynet.chaitin.net", req.GetHeader("Host"))
+	if !strings.EqualFold(req.GetHeader("Host"), "test.hitechwaf.vn") {
+		t.Errorf("want get Host: [%s], got: [%s]", "test.hitechwaf.vn", req.GetHeader("Host"))
 	}
 	req.SetHost("1.2.3.4")
 	if !strings.EqualFold(req.GetHeader("Host"), "1.2.3.4") {

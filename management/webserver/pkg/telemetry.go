@@ -40,7 +40,7 @@ type HiTechCloudVCwAFInfo struct {
 
 type TelemetryRequest struct {
 	Telemetry TelemetryInfo `json:"telemetry"`
-	Safeline  HiTechCloudVCwAFInfo  `json:"hitechcloud-vcwaf"`
+	HiTechCloudVCwAF  HiTechCloudVCwAFInfo  `json:"hitechcloud-vcwaf"`
 }
 
 func GetUploadTimestamp() string {
