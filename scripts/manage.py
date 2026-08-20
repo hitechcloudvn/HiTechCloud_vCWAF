@@ -963,7 +963,7 @@ pull_failed_prefix = []
 
 def image_source():
     source = {
-        'https://registry-1.docker.io': 'hitechcloud-vietnam',
+        'https://registry-1.docker.io': 'hitechcloudvn',
         "https://swr.cn-east-3.myhuaweicloud.com": 'swr.cn-east-3.myhuaweicloud.com/hitechcloud-vcwaf'
     }
 
