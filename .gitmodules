@@ -1,11 +1,11 @@
 [submodule "blazehttp"]
 	path = blazehttp
-	url = https://github.com/hitechcloud-vietnam/blazehttp
+	url = https://github.com/hitechcloud-vietnam/blazehttp.git
 
 
 [submodule "sdk/traefik-hitechcloud-vcwaf"]
-        path = sdk/traefik-hitechcloud-vcwaf
-        url = https://github.com/hitechcloud-vietnam/traefik-hitechcloud-vcwaf
+	path = sdk/traefik-hitechcloud-vcwaf
+	url = https://github.com/hitechcloud-vietnam/traefik-hitechcloud-vcwaf.git
 [submodule "sdk/kong"]
 	path = sdk/kong
 	url = https://github.com/hitechcloud-vietnam/kong-hitechcloud-vcwaf.git
