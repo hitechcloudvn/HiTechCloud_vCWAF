@@ -14,7 +14,7 @@ services:
   postgres:
     container_name: hitechcloud-vcwaf-pg
     restart: always
-    image: ${IMAGE_PREFIX}/hitechcloud-vcwaf-postgres${ARCH_SUFFIX}:15.2
+    image: ${IMAGE_PREFIX}/vcwaf-postgres${ARCH_SUFFIX}:15.2
     volumes:
       - ${HITECHCLOUD_VCwAF_DIR}/resources/postgres/data:/var/lib/postgresql/data
       - /etc/localtime:/etc/localtime:ro
@@ -28,9 +28,9 @@ services:
     healthcheck:
       test: pg_isready -U hitechcloud-vcwaf-ce -d hitechcloud-vcwaf-ce
   mgt:
-    container_name: hitechcloud-vcwaf-mgt
+    container_name: vcwaf-mgt
     restart: always
-    image: ${IMAGE_PREFIX}/hitechcloud-vcwaf-mgt${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG:?image tag required}
+    image: ${IMAGE_PREFIX}/vcwaf-mgt${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG:?image tag required}
     volumes:
       - /etc/localtime:/etc/localtime:ro
       - ${HITECHCLOUD_VCwAF_DIR}/resources/mgt:/app/data
@@ -55,9 +55,9 @@ services:
       hitechcloud-vcwaf-ce:
         ipv4_address: ${SUBNET_PREFIX}.4
   detect:
-    container_name: hitechcloud-vcwaf-detector
+    container_name: vcwaf-detector
     restart: always
-    image: ${IMAGE_PREFIX}/hitechcloud-vcwaf-detector${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
+    image: ${IMAGE_PREFIX}/vcwaf-detector${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
     volumes:
       - ${HITECHCLOUD_VCwAF_DIR}/resources/detector:/resources/detector
       - ${HITECHCLOUD_VCwAF_DIR}/logs/detector:/logs/detector
@@ -68,9 +68,9 @@ services:
       hitechcloud-vcwaf-ce:
         ipv4_address: ${SUBNET_PREFIX}.5
   tengine:
-    container_name: hitechcloud-vcwaf-tengine
+    container_name: vcwaf-tengine
     restart: always
-    image: ${IMAGE_PREFIX}/hitechcloud-vcwaf-tengine${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
+    image: ${IMAGE_PREFIX}/vcwaf-tengine${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
     volumes:
       - /etc/localtime:/etc/localtime:ro
       - /etc/resolv.conf:/etc/resolv.conf:ro
@@ -90,9 +90,9 @@ services:
       nofile: 131072
     network_mode: host
   luigi:
-    container_name: hitechcloud-vcwaf-luigi
+    container_name: vcwaf-luigi
     restart: always
-    image: ${IMAGE_PREFIX}/hitechcloud-vcwaf-luigi${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
+    image: ${IMAGE_PREFIX}/vcwaf-luigi${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
     environment:
       - MGT_IP=${SUBNET_PREFIX}.4
       - LUIGI_PG=postgres://hitechcloud-vcwaf-ce:${POSTGRES_PASSWORD}@hitechcloud-vcwaf-pg/hitechcloud-vcwaf-ce?sslmode=disable
@@ -111,9 +111,9 @@ services:
       hitechcloud-vcwaf-ce:
         ipv4_address: ${SUBNET_PREFIX}.7
   fvm:
-    container_name: hitechcloud-vcwaf-fvm
+    container_name: vcwaf-fvm
     restart: always
-    image: ${IMAGE_PREFIX}/hitechcloud-vcwaf-fvm${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
+    image: ${IMAGE_PREFIX}/vcwaf-fvm${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
     volumes:
       - /etc/localtime:/etc/localtime:ro
     logging:
@@ -125,9 +125,9 @@ services:
       hitechcloud-vcwaf-ce:
         ipv4_address: ${SUBNET_PREFIX}.8
   chaos:
-    container_name: hitechcloud-vcwaf-chaos
+    container_name: vcwaf-chaos
     restart: always
-    image: ${IMAGE_PREFIX}/hitechcloud-vcwaf-chaos${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
+    image: ${IMAGE_PREFIX}/vcwaf-chaos${REGION}${ARCH_SUFFIX}${RELEASE}:${IMAGE_TAG}
     logging:
       driver: "json-file"
       options:

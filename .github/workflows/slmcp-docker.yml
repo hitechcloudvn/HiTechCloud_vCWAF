@@ -35,7 +35,7 @@ jobs:
           push: true
           platforms: linux/amd64,linux/arm64
           tags: |
-            hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:latest
-            hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:${{ github.ref_name }}
-          cache-from: type=registry,ref=hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:buildcache
-          cache-to: type=registry,ref=hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:buildcache,mode=max
+            hitechcloudvn/vcwaf-mcp:latest
+            hitechcloudvn/vcwaf-mcp:${{ github.ref_name }}
+          cache-from: type=registry,ref=hitechcloudvn/vcwaf-mcp:buildcache
+          cache-to: type=registry,ref=hitechcloudvn/vcwaf-mcp:buildcache,mode=max

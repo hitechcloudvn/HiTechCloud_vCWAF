@@ -6,3 +6,9 @@
 [submodule "sdk/traefik-hitechcloud-vcwaf"]
         path = sdk/traefik-hitechcloud-vcwaf
         url = https://github.com/hitechcloud-vietnam/traefik-hitechcloud-vcwaf
+[submodule "sdk/kong"]
+	path = sdk/kong
+	url = https://github.com/hitechcloud-vietnam/kong-hitechcloud-vcwaf.git
+[submodule "sdk/lua-resty-t1k"]
+	path = sdk/lua-resty-t1k
+	url = https://github.com/hitechcloud-vietnam/lua-resty-t1k.git
