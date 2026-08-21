@@ -141,3 +141,36 @@ services:
     networks:
       hitechcloud-vcwaf-ce:
         ipv4_address: ${SUBNET_PREFIX}.10
+  extended:
+    container_name: vcwaf-extended
+    restart: always
+    build:
+      context: .
+      dockerfile: Dockerfile.extended
+    image: ${IMAGE_PREFIX}/vcwaf-extended:${IMAGE_TAG:-latest}
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ${HITECHCLOUD_VCwAF_DIR}/resources/extended:/app/data
+    environment:
+      - ENV=${EXTENDED_ENV:-production}
+      - PORT=${EXTENDED_PORT:-8443}
+      - DATABASE_URL=postgres://hitechcloud-vcwaf-ce:${POSTGRES_PASSWORD}@hitechcloud-vcwaf-pg/hitechcloud-vcwaf-ce?sslmode=disable
+      - JWT_SECRET=${EXTENDED_JWT_SECRET:-change-me-in-production}
+      - ADMIN_TOKEN=${EXTENDED_ADMIN_TOKEN:-}
+      - BACKUP_DIR=/app/data/backups
+      - METRICS_ENABLED=true
+      - METRICS_PATH=/metrics
+      - CLUSTER_SECRET=${EXTENDED_CLUSTER_SECRET:-}
+      - NODE_ID=${EXTENDED_NODE_ID:-node-1}
+    ports:
+      - ${EXTENDED_PORT:-8443}:8443
+    depends_on:
+      - postgres
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "5"
+    networks:
+      hitechcloud-vcwaf-ce:
+        ipv4_address: ${SUBNET_PREFIX}.11
