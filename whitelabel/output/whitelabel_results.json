@@ -1,0 +1,51 @@
+{
+  "mgt": {
+    "image": "mgt",
+    "binaries_found": 33,
+    "binaries_patched": 0,
+    "text_files_patched": 7,
+    "errors": []
+  },
+  "detector": {
+    "image": "detector",
+    "binaries_found": 4,
+    "binaries_patched": 3,
+    "text_files_patched": 1,
+    "errors": []
+  },
+  "fvm": {
+    "image": "fvm",
+    "binaries_found": 12,
+    "binaries_patched": 1,
+    "text_files_patched": 0,
+    "errors": []
+  },
+  "luigi": {
+    "image": "luigi",
+    "binaries_found": 1,
+    "binaries_patched": 1,
+    "text_files_patched": 0,
+    "errors": []
+  },
+  "chaos": {
+    "image": "chaos",
+    "binaries_found": 4,
+    "binaries_patched": 3,
+    "text_files_patched": 1,
+    "errors": []
+  },
+  "tengine": {
+    "image": "tengine",
+    "binaries_found": 11,
+    "binaries_patched": 1,
+    "text_files_patched": 7,
+    "errors": []
+  },
+  "postgres": {
+    "image": "postgres",
+    "binaries_found": 36,
+    "binaries_patched": 0,
+    "text_files_patched": 0,
+    "errors": []
+  }
+}
