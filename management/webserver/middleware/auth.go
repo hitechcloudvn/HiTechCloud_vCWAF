@@ -6,8 +6,8 @@ import (
 	"github.com/gin-contrib/sessions"
 	"github.com/gin-gonic/gin"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api/response"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/api/response"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/constants"
 )
 
 func AuthRequired(c *gin.Context) {

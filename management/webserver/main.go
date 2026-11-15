@@ -13,17 +13,17 @@ import (
 	"github.com/gin-contrib/sessions/cookie"
 	"github.com/gin-gonic/gin"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/cmd"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/middleware"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/cron"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/fvm"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/log"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/rpc"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/api"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/cmd"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/middleware"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/cron"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/fvm"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/log"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/rpc"
 )
 
 var (

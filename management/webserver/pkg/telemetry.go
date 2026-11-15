@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"time"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/utils"
 )
 
 type WebsiteResult struct {

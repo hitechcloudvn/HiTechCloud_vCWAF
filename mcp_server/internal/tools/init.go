@@ -1,9 +1,9 @@
 package tools
 
 import (
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/tools/analyze"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/tools/app"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/tools/rule"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/tools/analyze"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/tools/app"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/tools/rule"
 )
 
 func init() {

@@ -395,7 +395,7 @@ docker-compose -f docker-compose.whitelabel.yaml logs -f hitechcloud-mgt
 
 - **Email**: support@hitechcloud.vn
 - **Documentation**: https://docs.hitechcloud.vn/vcwaf
-- **GitHub**: https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF
+- **GitHub**: https://github.com/hitechcloudvn/HiTechCloud_vCWAF
 
 ## Conclusion
 

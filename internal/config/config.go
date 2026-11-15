@@ -48,7 +48,7 @@ func Load() (*Config, error) {
 	return &Config{
 		Env:         getEnv("ENV", "development"),
 		Port:        port,
-		DatabaseURL: getEnv("DATABASE_URL", "postgres://safeline-ce:CHANGE_ME@postgres:5432/safeline-ce?sslmode=disable"),
+		DatabaseURL: getEnv("DATABASE_URL", "postgres://hitechcloud-vcwaf-ce:CHANGE_ME@postgres:5432/hitechcloud-vcwaf-ce?sslmode=disable"),
 		JWTSecret:   getEnv("JWT_SECRET", "hitechcloud-vcwaf-secret-key"),
 		AdminToken:  getEnv("ADMIN_TOKEN", ""),
 

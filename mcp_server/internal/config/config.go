@@ -4,7 +4,7 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/errors"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/errors"
 	"gopkg.in/yaml.v3"
 )
 

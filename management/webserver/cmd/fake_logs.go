@@ -1,6 +1,6 @@
 package cmd
 
-import "hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
+import "github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
 
 func FakeLogs() {
 	model.InitDetectLogSamples()

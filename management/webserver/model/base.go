@@ -3,7 +3,7 @@ package model
 import (
 	"time"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/log"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/log"
 )
 
 // Base is a replacement for gorm.Model without DeletedAt, which is considered to be not good.

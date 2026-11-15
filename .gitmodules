@@ -1,14 +1,14 @@
 [submodule "blazehttp"]
 	path = blazehttp
-	url = https://github.com/hitechcloud-vietnam/blazehttp.git
+	url = https://github.com/hitechcloudvn/blazehttp.git
 
 
 [submodule "sdk/traefik-hitechcloud-vcwaf"]
 	path = sdk/traefik-hitechcloud-vcwaf
-	url = https://github.com/hitechcloud-vietnam/traefik-hitechcloud-vcwaf.git
+	url = https://github.com/hitechcloudvn/traefik-hitechcloud-vcwaf.git
 [submodule "sdk/kong"]
 	path = sdk/kong
-	url = https://github.com/hitechcloud-vietnam/kong-hitechcloud-vcwaf.git
+	url = https://github.com/hitechcloudvn/kong-hitechcloud-vcwaf.git
 [submodule "sdk/lua-resty-t1k"]
 	path = sdk/lua-resty-t1k
-	url = https://github.com/hitechcloud-vietnam/lua-resty-t1k.git
+	url = https://github.com/hitechcloudvn/lua-resty-t1k.git

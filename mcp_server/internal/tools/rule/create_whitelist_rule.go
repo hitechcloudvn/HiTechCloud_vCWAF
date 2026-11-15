@@ -3,9 +3,9 @@ package rule
 import (
 	"context"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/api"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/api/rule"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/logger"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/api"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/api/rule"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/logger"
 )
 
 type CreateWhitelistRule struct{}

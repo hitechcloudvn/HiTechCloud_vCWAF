@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/jmoiron/sqlx"
-	"hitechcloud-vcwaf/internal/models"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/models"
 )
 
 // WebhookService handles webhook operations

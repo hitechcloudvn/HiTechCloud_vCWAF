@@ -1,4 +1,4 @@
-module hitechcloud-vcwaf
+module github.com/hitechcloudvn/HiTechCloud_vCWAF
 
 go 1.22.2
 

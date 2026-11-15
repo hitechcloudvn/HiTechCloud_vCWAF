@@ -2,8 +2,8 @@ package fvm
 
 import (
 	"chaitin.cn/dev/go/errors"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/utils"
 )
 
 var GlobalFVM *FVM

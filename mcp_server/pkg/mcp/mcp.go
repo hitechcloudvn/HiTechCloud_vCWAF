@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/errors"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/logger"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/errors"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/logger"
 	"github.com/mark3labs/mcp-go/mcp"
 	"github.com/mark3labs/mcp-go/server"
 	"github.com/mcuadros/go-defaults"

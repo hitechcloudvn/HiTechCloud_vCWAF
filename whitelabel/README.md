@@ -44,7 +44,7 @@ whitelabel/
 
 1. **Clone the repository** (if not already done):
    ```bash
-   git clone https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF.git
+   git clone https://github.com/hitechcloudvn/HiTechCloud_vCWAF.git
    cd HiTechCloud_vCWAF/whitelabel
    ```
 
@@ -254,7 +254,7 @@ For support, contact:
 
 - **Email**: support@hitechcloud.vn
 - **Documentation**: https://docs.hitechcloud.vn/vcwaf
-- **GitHub**: https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF
+- **GitHub**: https://github.com/hitechcloudvn/HiTechCloud_vCWAF
 
 ## License
 

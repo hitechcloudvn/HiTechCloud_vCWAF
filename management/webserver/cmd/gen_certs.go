@@ -4,9 +4,9 @@ import (
 	"crypto/x509/pkix"
 	"path/filepath"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/utils"
 )
 
 func GenCerts() error {

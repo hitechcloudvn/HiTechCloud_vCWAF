@@ -1,4 +1,4 @@
-module hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd
+module github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd
 
 go 1.21
 

@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   mcp_server:
-    image: hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:latest
+    image: hitechcloudvn/vcwaf-mcp:latest
     container_name: mcp_server
     restart: always
     ports:

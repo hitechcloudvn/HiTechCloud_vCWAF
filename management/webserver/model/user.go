@@ -3,8 +3,8 @@ package model
 import (
 	"gorm.io/gorm/clause"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
 )
 
 type User struct {

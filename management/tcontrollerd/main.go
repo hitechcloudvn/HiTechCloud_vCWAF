@@ -10,13 +10,13 @@ import (
 	"syscall"
 	"time"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/controller"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/cron"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/ngcmd"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/controller"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/cron"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/ngcmd"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/log"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/log"
 )
 
 var (

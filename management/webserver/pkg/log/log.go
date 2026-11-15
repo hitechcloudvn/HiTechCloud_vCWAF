@@ -9,8 +9,8 @@ import (
 	"github.com/sirupsen/logrus"
 
 	"chaitin.cn/dev/go/log"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/utils"
 )
 
 func GetLogger(name string) *log.Logger {

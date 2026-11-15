@@ -7,7 +7,7 @@ import (
 	"gorm.io/gorm/schema"
 
 	"chaitin.cn/dev/go/errors"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
 )
 
 type PostgresDB struct {

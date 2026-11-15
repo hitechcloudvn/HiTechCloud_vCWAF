@@ -10,11 +10,11 @@ import (
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api/response"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/rpc"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/api/response"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/rpc"
 )
 
 func publishWebsiteConfig(website *model.Website) error {

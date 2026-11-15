@@ -7,8 +7,8 @@ import (
 	"gorm.io/gorm/clause"
 
 	"chaitin.cn/dev/go/errors"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
 )
 
 type PolicyGroup map[string]string

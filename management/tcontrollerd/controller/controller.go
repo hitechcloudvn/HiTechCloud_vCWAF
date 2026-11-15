@@ -4,9 +4,9 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/log"
-	pb "hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/proto/website"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/log"
+	pb "github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/proto/website"
 )
 
 var (

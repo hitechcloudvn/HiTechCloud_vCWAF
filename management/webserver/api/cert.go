@@ -8,9 +8,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api/response"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/utils"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/api/response"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/utils"
 )
 
 type postSSLCertRequest struct {

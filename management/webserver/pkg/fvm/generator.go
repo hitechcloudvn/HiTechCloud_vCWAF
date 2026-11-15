@@ -7,14 +7,14 @@ import (
 
 	"gorm.io/gorm"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/config"
 
 	"chaitin.cn/dev/go/errors"
 	"chaitin.cn/dev/go/log"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/fvm/fsl"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/fvm/fsl"
 )
 
 const (

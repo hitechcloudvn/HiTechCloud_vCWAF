@@ -1,4 +1,4 @@
-module hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver
+module github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver
 
 go 1.21
 

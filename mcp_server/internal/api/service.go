@@ -5,9 +5,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/config"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/errors"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/logger"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/errors"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/logger"
 )
 
 // APIClient API client implementation

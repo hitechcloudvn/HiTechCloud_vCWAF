@@ -4,11 +4,11 @@ import (
 	"flag"
 	"fmt"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/api"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/config"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/tools"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/logger"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/mcp"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/api"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/tools"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/logger"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/mcp"
 )
 
 func main() {

@@ -1,0 +1,103 @@
+name: Release
+
+permissions:
+  contents: write
+  packages: write
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to release (e.g. v9.2.7)"
+        required: true
+        type: string
+
+env:
+  GHCR_REPO: ghcr.io/hitechcloudvn/vcwaf-extended
+  DOCKERHUB_REPO: hitechcloudvn/vcwaf-extended
+
+jobs:
+  github-release:
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+          fetch-depth: 0
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.RELEASE_TAG }}
+          name: HiTechCloud vCWAF ${{ env.RELEASE_TAG }}
+          generate_release_notes: true
+          body: |
+            ## English
+            HiTechCloud vCWAF `${{ env.RELEASE_TAG }}` — community edition release, built by CI/CD.
+            See the [Install Guide](https://docs.hitechwaf.vn/en/GetStarted/Deploy) for deployment.
+
+            ## Tiếng Việt
+            HiTechCloud vCWAF `${{ env.RELEASE_TAG }}` — bản phát hành cộng đồng, được CI/CD build.
+            Xem [Hướng dẫn cài đặt](https://docs.hitechwaf.vn/en/GetStarted/Deploy) để triển khai.
+          files: |
+            compose.yaml
+            version.json
+            LICENSE.md
+
+  docker-extended:
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+      DOCKERHUB_USERNAME: ${{ secrets.DOCKERIO_USERNAME }}
+      DOCKERHUB_PASSWORD: ${{ secrets.DOCKERIO_PASSWORD }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v3
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Login to Docker Hub
+        if: ${{ env.DOCKERHUB_USERNAME != '' && env.DOCKERHUB_PASSWORD != '' }}
+        uses: docker/login-action@v3
+        with:
+          username: ${{ env.DOCKERHUB_USERNAME }}
+          password: ${{ env.DOCKERHUB_PASSWORD }}
+
+      - name: Login to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Compute image tags
+        id: tags
+        run: |
+          TAGS="${GHCR_REPO}:latest,${GHCR_REPO}:${RELEASE_TAG}"
+          if [ -n "$DOCKERHUB_USERNAME" ] && [ -n "$DOCKERHUB_PASSWORD" ]; then
+            TAGS="$TAGS,${DOCKERHUB_REPO}:latest,${DOCKERHUB_REPO}:${RELEASE_TAG}"
+          else
+            echo "Docker Hub credentials absent - pushing to GHCR only"
+          fi
+          echo "list=$TAGS" >> $GITHUB_OUTPUT
+
+      - name: Build and push
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: Dockerfile.extended
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.tags.outputs.list }}

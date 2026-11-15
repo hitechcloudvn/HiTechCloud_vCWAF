@@ -3,7 +3,7 @@ package services
 import (
 	"time"
 
-	"hitechcloud-vcwaf/internal/models"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/models"
 )
 
 // BackupService additional methods

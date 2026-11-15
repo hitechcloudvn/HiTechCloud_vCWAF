@@ -5,7 +5,7 @@ import (
 	"strings"
 
 	"github.com/gin-gonic/gin"
-	"hitechcloud-vcwaf/internal/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/config"
 )
 
 // CORS middleware handles Cross-Origin Resource Sharing

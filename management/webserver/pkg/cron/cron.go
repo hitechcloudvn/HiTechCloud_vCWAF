@@ -3,7 +3,7 @@ package cron
 import (
 	"github.com/robfig/cron/v3"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/log"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/log"
 )
 
 var logger = log.GetLogger("cron")

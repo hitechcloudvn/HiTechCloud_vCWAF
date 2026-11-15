@@ -5,8 +5,8 @@ import (
 	"strconv"
 
 	"github.com/gin-gonic/gin"
-	"hitechcloud-vcwaf/internal/models"
-	"hitechcloud-vcwaf/internal/services"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/models"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/services"
 )
 
 // Backup additional handlers

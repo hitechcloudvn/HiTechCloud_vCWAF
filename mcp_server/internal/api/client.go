@@ -10,8 +10,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/errors"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/logger"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/errors"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/logger"
 )
 
 // Client API client

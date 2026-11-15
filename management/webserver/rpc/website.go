@@ -6,9 +6,9 @@ import (
 	"time"
 
 	"chaitin.cn/dev/go/errors"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
-	pb "hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/proto/website"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
+	pb "github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/proto/website"
 )
 
 var (

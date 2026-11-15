@@ -48,14 +48,14 @@ docker run -d \
   -e HITECHCLOUD_VCwAF_ADDRESS="https://your.hitechcloud-vcwaf.com" \
   -e LISTEN_PORT=5678 \
   -e LISTEN_ADDRESS="0.0.0.0" \
-  hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:latest
+  hitechcloudvn/HiTechCloud_vCWAF-mcp:latest
 ```
 
 #### Method 2: Using docker-compose
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF-mcp.git
+git clone https://github.com/hitechcloudvn/HiTechCloud_vCWAF-mcp.git
 cd hitechcloud-vcwaf-mcp
 
 # 2. Edit docker-compose.yml to configure environment variables
@@ -63,7 +63,7 @@ cd hitechcloud-vcwaf-mcp
 # version: '3'
 # services:
 #   mcp:
-#     image: hitechcloud-vietnam/HiTechCloud_vCWAF-mcp:latest
+#     image: hitechcloudvn/HiTechCloud_vCWAF-mcp:latest
 #     container_name: hitechcloud-vcwaf-mcp
 #     ports:
 #       - "5678:5678"
@@ -81,7 +81,7 @@ docker compose -f docker-compose.yml up -d
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/hitechcloud-vietnam/HiTechCloud_vCWAF.git
+git clone https://github.com/hitechcloudvn/HiTechCloud_vCWAF.git
 cd hitechcloud-vcwaf-mcp
 
 # 2. Install dependencies

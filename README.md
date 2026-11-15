@@ -1,3 +1,5 @@
+> **English** | [Tiếng Việt](README.vi.md)
+
 <p align="center">
   <img src="/images/banner.png" width="400" />
 </p>
@@ -7,28 +9,27 @@
 </h4>
 
 <p align="center">
-  <a target="_blank" href="https://ly.safepoint.cloud/laA8asp">🏠 Website</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://ly.safepoint.cloud/w2AeHhb">📖 Docs</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://ly.safepoint.cloud/hSMd4SH">🔍 Live Demo</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://discord.gg/SVnZGzHFvn">🙋‍♂️ Discord</a> &nbsp; | &nbsp;
-  <a target="_blank" href="/README_CN.md">中文版</a>
+  <a target="_blank" href="https://hitechwaf.vn/">🏠 Website</a> &nbsp; | &nbsp;
+  <a target="_blank" href="https://docs.hitechwaf.vn/">📖 Docs</a> &nbsp; | &nbsp;
+  <a target="_blank" href="https://demo.hitechwaf.vn:9443/">🔍 Live Demo</a> &nbsp; | &nbsp;
+  <a target="_blank" href="/README.vi.md">Tiếng Việt</a>
 </p>
 
 <h3 align="center">🏆 Achievements</h3>
 
 <p align="center">
   <a href="https://trendshift.io/repositories/30?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/repositories/30" alt="hitechcloud-vietnam/HiTechCloud_vCWAF — #1 GitHub Trending Repository" width="250" height="55" />
+    <img src="https://trendshift.io/api/badge/repositories/30" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 GitHub Trending Repository" width="250" height="55" />
   </a>
   <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/daily?language=Go" alt="hitechcloud-vietnam/HiTechCloud_vCWAF — #1 Go Repository of the Day" width="250" height="55" />
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/daily?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 Go Repository of the Day" width="250" height="55" />
   </a>
   <br /><br />
   <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/weekly?language=Go" alt="hitechcloud-vietnam/HiTechCloud_vCWAF — #1 Go Repository of the Week" width="250" height="55" />
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/weekly?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 Go Repository of the Week" width="250" height="55" />
   </a>
   <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/monthly?language=Go" alt="hitechcloud-vietnam/HiTechCloud_vCWAF — #9 Go Repository of the Month" width="250" height="55" />
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/monthly?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #9 Go Repository of the Month" width="250" height="55" />
   </a>
 </p>
 
@@ -90,9 +91,6 @@ List of the main features as follows:
 
 ## 🚀 Quickstart
 
-> [!WARNING]
-> 中国大陆用户安装国际版可能会导致无法连接云服务，请查看 [中文版安装文档](https://docs.hitechwaf.vn/zh/%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97/%E5%AE%89%E8%A3%85%E9%9B%B7%E6%B1%A0)
-
 #### 📦 Installing
 
 Information on how to install HiTechCloud vCWAF can be found in the [Install Guide](https://docs.hitechwaf.vn/en/GetStarted/Deploy)
@@ -135,18 +133,10 @@ Yes, HiTechCloud vCWAF is production-ready.
 
 #### 🙋‍♂️ Community
 
-Join our [Discord](https://discord.gg/SVnZGzHFvn) to get community support, the core team members are identified by the STAFF role in Discord.
-
-- channel [#feedback](https://discord.com/channels/1243085666485534830/1243120292822253598): for new features discussion.
-- channel [#FAQ](https://discord.com/channels/1243085666485534830/1263761679619981413): for FAQ.
-- channel [#general](https://discord.com/channels/1243085666485534830/1243115843919806486): for any other questions.
-
-Several contact options exist for our community, the primary one being Discord. These are in addition to GitHub issues for creating a new issue.
+For questions and support, please [open a GitHub issue](https://github.com/hitechcloudvn/HiTechCloud_vCWAF/issues). You can also follow us on X for news and updates.
 
 <p align="left">
-  <a target="_blank" href="https://discord.gg/SVnZGzHFvn"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white"></a> &nbsp;
-  <a target="_blank" href="https://x.com/hitechcloud_vcwf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a> &nbsp;
-  <a target="_blank" href="/images/wechat.png"><img src="https://img.shields.io/badge/WeChat-07C160?style=flat&logo=wechat&logoColor=white"></a>
+  <a target="_blank" href="https://x.com/hitechcloud_vcwf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a>
 </p>
 
 #### 💪 PRO Edition

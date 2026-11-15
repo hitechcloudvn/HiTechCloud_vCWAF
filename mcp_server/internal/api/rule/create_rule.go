@@ -3,8 +3,8 @@ package rule
 import (
 	"context"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/api"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/errors"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/api"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/errors"
 )
 
 type CreateRuleRequest struct {

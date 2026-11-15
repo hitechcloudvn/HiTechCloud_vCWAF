@@ -35,17 +35,17 @@ mkdir -p management/webserver/submodule/fvm/
 mkdir -p management/webserver/submodule/libct/
 
 cd management/webserver/submodule/fvm/
-# Download https://chaitin.cn/patronus/fvm/-/tags 1.8.21 release:release, https://chaitin.cn/patronus/fvm/-/jobs/6716645
+# Download fvm 1.8.21 (proprietary component; prebuilt binary)
 unzip artifacts.zip
 rm artifacts.zip
 
 cd management/webserver/submodule/libct/
-# Download https://chaitin.cn/patronus/libct/-/tags 1.1.1.0 release, https://chaitin.cn/patronus/libct/-/jobs/7229201
+# Download libct 1.1.1.0 (proprietary component; prebuilt binary)
 # rename
 rm artifacts.zip
 
 cd management/webserver/submodule/
-# Download https://chaitin.cn/patronus/fusion-2/-/tags 5.3.9-r1 build:release, https://chaitin.cn/patronus/fusion-2/-/jobs/7326007
+# Download fusion-2 5.3.9-r1 (proprietary component; prebuilt binary)
 # rename
 unzip artifacts.zip
 mv artifacts/lib/libfusion.so libfvm.so

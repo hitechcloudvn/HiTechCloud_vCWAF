@@ -3,8 +3,8 @@ package app
 import (
 	"context"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/api/app"
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/pkg/logger"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/api/app"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/pkg/logger"
 )
 
 type CreateApp struct{}

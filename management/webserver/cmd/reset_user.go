@@ -1,8 +1,8 @@
 package cmd
 
 import (
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
 )
 
 func ResetUser(username string) {

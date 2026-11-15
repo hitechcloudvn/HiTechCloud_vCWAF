@@ -15,10 +15,10 @@ import (
 	_ "github.com/lib/pq"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"hitechcloud-vcwaf/internal/api/middleware"
-	v2 "hitechcloud-vcwaf/internal/api/v2"
-	"hitechcloud-vcwaf/internal/config"
-	"hitechcloud-vcwaf/internal/services"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/api/middleware"
+	v2 "github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/api/v2"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/services"
 )
 
 func main() {

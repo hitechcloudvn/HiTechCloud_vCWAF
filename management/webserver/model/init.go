@@ -3,7 +3,7 @@ package model
 import (
 	"gorm.io/gorm"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
 )
 
 func InitModels() error {

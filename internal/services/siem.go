@@ -4,7 +4,7 @@ import (
 	"time"
 
 	"github.com/jmoiron/sqlx"
-	"hitechcloud-vcwaf/internal/models"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/models"
 )
 
 // SIEMService handles SIEM integration operations

@@ -10,11 +10,11 @@ import (
 	"github.com/pquerna/otp"
 	"github.com/pquerna/otp/totp"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api/response"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/log"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/api/response"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/log"
 )
 
 var logger = log.GetLogger("api")

@@ -5,8 +5,8 @@ import (
 	"encoding/hex"
 	"io/ioutil"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/constants"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/utils"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/constants"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/utils"
 )
 
 const (

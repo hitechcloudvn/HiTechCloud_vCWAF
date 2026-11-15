@@ -1,4 +1,4 @@
-module github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server
+module github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server
 
 go 1.24.1
 

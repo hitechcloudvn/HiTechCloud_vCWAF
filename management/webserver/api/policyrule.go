@@ -3,16 +3,16 @@ package api
 import (
 	"net/http"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/fvm"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/fvm"
 
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
 	"chaitin.cn/dev/go/errors"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/api/response"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/webserver/pkg/database"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/api/response"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/webserver/pkg/database"
 )
 
 type putSwitchRequest struct {

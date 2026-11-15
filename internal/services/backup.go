@@ -5,8 +5,8 @@ import (
 	"time"
 
 	"github.com/jmoiron/sqlx"
-	"hitechcloud-vcwaf/internal/config"
-	"hitechcloud-vcwaf/internal/models"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/config"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/internal/models"
 )
 
 // BackupService handles backup and restore operations

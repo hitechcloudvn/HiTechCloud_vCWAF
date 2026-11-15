@@ -12,10 +12,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/model"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/ngcmd"
-	pb "hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/proto/website"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/utils"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/model"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/ngcmd"
+	pb "github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/proto/website"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/utils"
 )
 
 const (

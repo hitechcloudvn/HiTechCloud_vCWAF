@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/hitechcloud-vietnam/HiTechCloud_vCWAF/mcp_server/internal/api"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/mcp_server/internal/api"
 )
 
 type GetEventListRequest struct {

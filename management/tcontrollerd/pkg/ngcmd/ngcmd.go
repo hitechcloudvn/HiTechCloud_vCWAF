@@ -6,7 +6,7 @@ import (
 	"strings"
 
 	"chaitin.cn/dev/go/errors"
-	"hitechcloud-vietnam/hitechcloud-vcwaf-2/management/tcontrollerd/pkg/log"
+	"github.com/hitechcloudvn/HiTechCloud_vCWAF/management/tcontrollerd/pkg/log"
 )
 
 var logger = log.GetLogger("ngcmd")
