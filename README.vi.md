@@ -1,148 +1,84 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud vCWAF: Tường lửa ứng dụng web tự vận hành, lọc lưu lượng HTTP trước khi tới website"></p>
 
-<p align="center">
-  <img src="/images/banner.png" width="400" />
-</p>
+# HiTechCloud vCWAF
 
-<h4 align="center">
-  HiTechCloud vCWAF - Biến các ứng dụng web của bạn an toàn
-</h4>
+[English](README.md) · **Tiếng Việt**
 
-<p align="center">
-  <a target="_blank" href="https://hitechwaf.vn/">🏠 Website</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://docs.hitechwaf.vn/">📖 Tài liệu</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://demo.hitechwaf.vn:9443/">🔍 Demo trực tiếp</a> &nbsp; | &nbsp;
-  <a target="_blank" href="/README.md">English</a>
-</p>
+HiTechCloud vCWAF là tường lửa ứng dụng web chạy trên máy chủ của bạn. Nó đứng làm reverse proxy: mỗi yêu cầu HTTP qua bộ phát hiện trước, chỉ yêu cầu sạch mới tới ứng dụng. Hệ thống gồm các container Docker và một trang quản trị web; Kong, Traefik, OpenResty, Ingress-NGINX hoặc mã Go của bạn cũng gọi được cùng bộ phát hiện này.
 
-<h3 align="center">🏆 Thành tích</h3>
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud_vcwaf-vi.pptx), [PDF](docs/presentation/hitechcloud_vcwaf-vi.pdf)
 
-<p align="center">
-  <a href="https://trendshift.io/repositories/30?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/repositories/30" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 GitHub Trending Repository" width="250" height="55" />
-  </a>
-  <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/daily?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 Go Repository of the Day" width="250" height="55" />
-  </a>
-  <br /><br />
-  <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/weekly?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 Go Repository of the Week" width="250" height="55" />
-  </a>
-  <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/monthly?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #9 Go Repository of the Month" width="250" height="55" />
-  </a>
-</p>
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Tường lửa xử lý những gì: Phát hiện tấn công web; Giới hạn tần suất; Thử thách bot; Xác thực truy cập; Bảo vệ động; Máy chủ MCP"></p>
 
-## 👋 GIỚI THIỆU
+## Cách hoạt động
 
-HiTechCloud vCWAF là **`WAF (Tường lửa ứng dụng web)`** tự lưu trữ để bảo vệ các ứng dụng web của bạn khỏi các cuộc tấn công và khai thác lỗ hổng.
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Người dùng → Proxy → Bộ phát hiện → Kết luận → Trang quản trị"></p>
 
-Tường lửa ứng dụng web giúp bảo vệ các ứng dụng web bằng cách lọc và giám sát lưu lượng HTTP giữa ứng dụng web và Internet. WAF thường bảo vệ ứng dụng web khỏi các cuộc tấn công như `chèn SQL`, `XSS`, `chèn mã`, `chèn lệnh hệ điều hành`, `chèn CRLF`, `chèn ldap`, `chèn xpath`, `RCE`, `XXE`, `SSRF`, `traversal đường dẫn`, `backdoor`, `bruteforce`, `http-flood`, `lạm dụng bot`, v.v.
+## Các kiểu tấn công được kiểm tra
 
-#### 💡 Nguyên lý hoạt động
+SQL injection, XSS, chèn mã, chèn lệnh hệ điều hành, CRLF injection, LDAP injection, XPath injection, thực thi mã từ xa, XXE, SSRF, path traversal, backdoor, dò mật khẩu, HTTP flood và lạm dụng bằng bot.
 
-<img src="/images/how-it-works.png" width="800" />
+## Chức năng bật được cho từng ứng dụng
 
-Bằng cách triển khai WAF trước ứng dụng web, một lớp khiên được đặt giữa ứng dụng web và Internet. Trong khi proxy bảo vệ danh tính của máy khách bằng một trung gian, WAF là một loại reverse-proxy, bảo vệ máy chủ khỏi bị lộ bằng cách cho các máy khách đi qua WAF trước khi đến máy chủ.
+| Chức năng | Tác dụng |
+| --- | --- |
+| Chặn tấn công web | Kiểm tra từng yêu cầu và chặn yêu cầu mang mã tấn công |
+| Giới hạn tần suất | Hạn chế flood, dò mật khẩu và lưu lượng tăng vọt từ một nguồn |
+| Thử thách chống bot | Hiện trang kiểm tra, trình duyệt thật đi qua, chương trình tự động bị dừng |
+| Thử thách xác thực | Hỏi mật khẩu trước khi cho vào ứng dụng |
+| Bảo vệ động | Mã hoá HTML và JavaScript của trang khác nhau ở mỗi lượt truy cập |
 
-WAF bảo vệ các ứng dụng web của bạn bằng cách lọc, giám sát và chặn mọi lưu lượng HTTP/S độc hại đi tới ứng dụng web, đồng thời ngăn chặn mọi dữ liệu trái phép rời khỏi ứng dụng. WAF làm điều này bằng cách tuân theo một tập hợp chính sách giúp xác định lưu lượng nào là độc hại và lưu lượng nào là an toàn. Cũng như proxy hoạt động như một trung gian để bảo vệ danh tính của máy khách, WAF hoạt động tương tự nhưng đóng vai trò là trung gian reverse proxy bảo vệ máy chủ ứng dụng web khỏi máy khách có khả năng độc hại.
+## Yêu cầu
 
-Các năng lực cốt lõi bao gồm:
+- Máy chủ Linux có Docker và Docker Compose
+- Một dải mạng riêng `/24` còn trống cho các container (`SUBNET_PREFIX`)
+- Cổng 80 và 443 cho proxy, 9443 cho trang quản trị
 
-- Phòng chống tấn công web
-- Chủ động phòng chống lạm dụng bot
-- Mã hoá HTML & JS
-- Giới hạn tần suất theo IP
-- Danh sách kiểm soát truy cập web
+## Cài đặt
 
-#### ⚡️ Ảnh chụp màn hình
+```bash
+git clone --recurse-submodules https://github.com/hitechcloudvn/HiTechCloud_vCWAF.git
+cd HiTechCloud_vCWAF
+docker compose up -d
+```
 
-| <img src="./images/screenshot-1.png" width=370 /> | <img src="./images/screenshot-2.png" width=370 /> |
-| ------------------------------------------------- | ------------------------------------------------- | 
-| <img src="./images/screenshot-3.png" width=370 /> | <img src="./images/screenshot-4.png" width=370 /> | 
+`compose.yaml` đọc các biến sau từ `.env` hoặc biến môi trường:
 
-Xem [Demo trực tiếp](https://demo.hitechwaf.vn:9443/)
+| Biến | Bắt buộc | Ý nghĩa |
+| --- | --- | --- |
+| `HITECHCLOUD_VCwAF_DIR` | có | Thư mục dữ liệu và nhật ký trên máy chủ |
+| `IMAGE_PREFIX`, `IMAGE_TAG` | có | Tiền tố registry và phiên bản image |
+| `ARCH_SUFFIX`, `REGION`, `RELEASE` | không | Hậu tố của tên image |
+| `SUBNET_PREFIX` | có | Ba octet đầu của mạng container |
+| `POSTGRES_PASSWORD` | có | Mật khẩu cơ sở dữ liệu |
+| `MGT_PORT` | không | Cổng trang quản trị, mặc định `9443` |
+| `EXTENDED_PORT` | không | Cổng API mở rộng, mặc định `8443` |
+| `EXTENDED_JWT_SECRET`, `EXTENDED_ADMIN_TOKEN`, `EXTENDED_CLUSTER_SECRET` | nên đặt | Bí mật của API mở rộng |
 
-## 🔥 TÍNH NĂNG
+Hướng dẫn từng bước nằm trên trang tài liệu: [triển khai](https://docs.hitechwaf.vn/en/GetStarted/Deploy) và [thêm ứng dụng](https://docs.hitechwaf.vn/en/GetStarted/AddApplication).
 
-Danh sách các tính năng chính như sau:
+## API mở rộng
 
-- **`Chặn tấn công web`**
-  - Phòng chống mọi loại tấn công web, như `chèn SQL`, `XSS`, `chèn mã`, `chèn lệnh hệ điều hành`, `chèn CRLF`, `XXE`, `SSRF`, `traversal đường dẫn`, v.v.
-- **`Giới hạn tần suất`**
-  - Bảo vệ ứng dụng web của bạn khỏi `tấn công DoS`, `thử bruteforce`, `lưu lượng tăng đột biến` và các loại lạm dụng khác bằng cách kiểm soát lưu lượng vượt quá giới hạn đã định.
-- **`Xác thực Anti-Bot`**
-  - Các thử thách Anti-Bot để bảo vệ trang web của bạn khỏi `tấn công bot`; người dùng thật sẽ được cho phép, trình thu thập và bot sẽ bị chặn.
-- **`Xác thực mật khẩu`**
-  - Khi bật xác thực mật khẩu, khách truy cập cần nhập mật khẩu, nếu không sẽ bị chặn.
-- **`Bảo vệ động`**
-  - Khi bật bảo vệ động, mã HTML và JS trong máy chủ web của bạn sẽ được mã hoá động trong mỗi lần truy cập.
+Container `extended` được dựng từ `Dockerfile.extended`. Nó phục vụ `/health`, `/metrics` và các nhóm sau dưới `/api/v2`: tenant, bảo mật API, JWT, GraphQL, bot, giới hạn tần suất, uy tín IP, dữ liệu mối đe doạ, GeoIP, SIEM, syslog, webhook, sao lưu, cụm, gateway, Prometheus và OpenTelemetry. Cấu trúc cơ sở dữ liệu nằm trong [`migrations/`](migrations).
 
-#### 🧩 Minh hoạ
+> [!WARNING]
+> API này đang được phát triển. Nhiều dịch vụ còn đoạn mã `TODO` (phân tích GraphQL, kiểm tra JWT, gửi syslog, chuyển tiếp SIEM, đồng bộ cụm). Hãy coi đây là dịch vụ nội bộ và không mở cổng 8443 ra internet.
 
-|                               | Người dùng hợp lệ                                  | Người dùng độc hại                                                 |
-| ----------------------------- | --------------------------------------------------- | ---------------------------------------------------------------- | 
-| **`Chặn tấn công web`**       | <img src="./images/skeleton.png" width=270 />       | <img src="./images/blocked-for-attack-detected.png" width=270 /> |
-| **`Giới hạn tần suất`**       | <img src="./images/skeleton.png" width=270 />       | <img src="./images/blocked-for-access-too-fast.png" width=270 /> |
-| **`Xác thực Anti-Bot`**       | <img src="./images/captcha-1.gif" width=270 />      | <img src="./images/captcha-2.gif" width=270 />                    |
-| **`Xác thực mật khẩu`**       | <img src="./images/auth-1.gif" width=270 />         | <img src="./images/auth-2.gif" width=270 />                       |
-| **`Bảo vệ động HTML`**        | <img src="./images/dynamic-html-1.png" width=270 /> | <img src="./images/dynamic-html-2.png" width=270 />               |
-| **`Bảo vệ động JS`**          | <img src="./images/dynamic-js-1.png" width=270 />   | <img src="./images/dynamic-js-2.png" width=270 />                 | 
+## Tích hợp
 
-## 🚀 Bắt đầu nhanh
+- [Máy chủ MCP](mcp_server/README.md): công cụ để trợ lý AI tạo ứng dụng, luật cho phép, luật chặn và đọc sự kiện tấn công
+- [Ingress-NGINX](sdk/ingress-nginx/README.md): plugin cho lưu lượng ingress của Kubernetes
+- [Plugin Kong](https://github.com/hitechcloudvn/kong-hitechcloud-vcwaf), [plugin Traefik](https://github.com/hitechcloudvn/traefik-hitechcloud-vcwaf), [thư viện OpenResty](https://github.com/hitechcloudvn/lua-resty-t1k), [thư viện Go](https://github.com/hitechcloudvn/t1k-go)
+- [BlazeHTTP](https://github.com/hitechcloudvn/blazehttp): đo WAF chặn được bao nhiêu mẫu tấn công và chặn nhầm bao nhiêu yêu cầu bình thường
 
-#### 📦 Cài đặt
+## Hỗ trợ
 
-Thông tin về cách cài đặt HiTechCloud vCWAF có trong [Hướng dẫn cài đặt](https://docs.hitechwaf.vn/en/GetStarted/Deploy)
+Mở [GitHub issue](https://github.com/hitechcloudvn/HiTechCloud_vCWAF/issues) khi gặp lỗi hoặc có câu hỏi. Với bản PRO, liên hệ HiTechCloud để biết gói và giá.
 
-#### ⚙️ Bảo vệ ứng dụng web
+## Giấy phép
 
-Xem [Cấu hình](https://docs.hitechwaf.vn/en/GetStarted/AddApplication)
+Xem [LICENSE.md](LICENSE.md) (GPL-3.0).
 
-## 📋 Thông tin thêm
+## Tài liệu dự án
 
-#### Đánh giá hiệu quả
-
-| Chỉ số            | ModSecurity, Cấp 1     | CloudFlare, Miễn phí   | HiTechCloud vCWAF, Balance | HiTechCloud vCWAF, Strict |
-| ----------------- | -------------------- | -------------------- | ---------------------- | --------------------- |
-| Tổng số mẫu       | 33669                | 33669                | 33669                  | 33669                 |
-| **Phát hiện**     | 69.74%               | 10.70%               | 71.65%                 | **76.17%**            |
-| **Dương tính giả**| 17.58%               | 0.07%                | **0.07%**              | 0.22%                 |
-| **Độ chính xác**  | 82.20%               | 98.40%               | **99.45%**             | 99.38%                |
-
-
-#### HiTechCloud vCWAF đã sẵn sàng cho sản phẩm chưa?
-
-Có, HiTechCloud vCWAF đã sẵn sàng cho sản phẩm.
-
-- Hơn 400.000 lượt cài đặt trên toàn thế giới
-- Bảo vệ hơn 1.000.000 trang web
-- Xử lý hơn 30.000.000.000 yêu cầu HTTP mỗi ngày
-
-#### 🌟 Ghi nhận từ cộng đồng
-
-- Được chấm **10.0/10** bởi [HelloGitHub](https://hellogithub.com/en/repository/0d07cfe266af4c25ba3eadf2c3d06f50)
-- Được liệt kê trong [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
-- Được công nhận là tường lửa web mã nguồn mở phổ biến nhất trên GitHub
-
-#### 🔌 Tích hợp hệ sinh thái
-
-- [HiTechCloud vCWAF MCP Server](./mcp_server/README.md) để quản lý và điều khiển với sự hỗ trợ của AI
-- Plugin [Ingress-NGINX](./sdk/ingress-nginx/README.md) để bảo vệ lưu lượng ingress Kubernetes
-- Plugin [Kong Gateway](./sdk/kong/Readme.md) để bảo vệ API và dịch vụ
-
-#### 🙋‍♂️ Cộng đồng
-
-Để được hỗ trợ, vui lòng [mở một GitHub issue](https://github.com/hitechcloudvn/HiTechCloud_vCWAF/issues). Bạn cũng có thể theo dõi chúng tôi trên X để nhận tin tức và cập nhật.
-
-<p align="left">
-  <a target="_blank" href="https://x.com/hitechcloud_vcwf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a>
-</p>
-
-#### 💪 Phiên bản PRO
-
-HiTechCloud vCWAF PRO đã sẵn sàng! Liên hệ với chúng tôi để biết gói dịch vụ và bảng giá.
-
-#### 📝 Giấy phép
-
-Xem [Giấy phép](/LICENSE.md) để biết chi tiết.
+[Giấy phép](LICENSE.md) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md)
