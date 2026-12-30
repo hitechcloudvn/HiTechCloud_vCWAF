@@ -1,148 +1,84 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud vCWAF: Self-hosted web application firewall that filters HTTP traffic in front of your sites"></p>
 
-<p align="center">
-  <img src="/images/banner.png" width="400" />
-</p>
+# HiTechCloud vCWAF
 
-<h4 align="center">
-  HiTechCloud vCWAF - Make your web apps secure
-</h4>
+**English** · [Tiếng Việt](README.vi.md)
 
-<p align="center">
-  <a target="_blank" href="https://hitechwaf.vn/">🏠 Website</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://docs.hitechwaf.vn/">📖 Docs</a> &nbsp; | &nbsp;
-  <a target="_blank" href="https://demo.hitechwaf.vn:9443/">🔍 Live Demo</a> &nbsp; | &nbsp;
-  <a target="_blank" href="/README.vi.md">Tiếng Việt</a>
-</p>
+HiTechCloud vCWAF is a web application firewall you run on your own server. It works as a reverse proxy: each HTTP request goes to a detection engine first, and only clean requests reach the web application. The stack is a set of Docker containers with a web console, and it can also be called from Kong, Traefik, OpenResty, Ingress-NGINX or your own Go code.
 
-<h3 align="center">🏆 Achievements</h3>
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud_vcwaf-en.pptx), [PDF](docs/presentation/hitechcloud_vcwaf-en.pdf)
 
-<p align="center">
-  <a href="https://trendshift.io/repositories/30?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/repositories/30" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 GitHub Trending Repository" width="250" height="55" />
-  </a>
-  <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/daily?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 Go Repository of the Day" width="250" height="55" />
-  </a>
-  <br /><br />
-  <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/weekly?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #1 Go Repository of the Week" width="250" height="55" />
-  </a>
-  <a href="https://trendshift.io/repositories/30?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-30" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/30/monthly?language=Go" alt="hitechcloudvn/HiTechCloud_vCWAF — #9 Go Repository of the Month" width="250" height="55" />
-  </a>
-</p>
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the firewall covers: Web attack detection; Rate limiting; Bot challenge; Access authentication; Dynamic protection; MCP server"></p>
 
-## 👋 INTRODUCTION
+## How it works
 
-HiTechCloud vCWAF is a self-hosted **`WAF(Web Application Firewall)`** to protect your web apps from attacks and exploits.
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Client → Proxy → Detector → Verdict → Console"></p>
 
-A web application firewall helps protect web apps by filtering and monitoring HTTP traffic between a web application and the Internet. It typically protects web apps from attacks such as `SQL injection`, `XSS`, `code injection`, `os command injection`, `CRLF injection`, `ldap injection`, `xpath injection`, `RCE`, `XXE`, `SSRF`, `path traversal`, `backdoor`, `bruteforce`, `http-flood`, `bot abused`, among others.
+## Attacks it looks for
 
-#### 💡 How It Works
+SQL injection, XSS, code injection, OS command injection, CRLF injection, LDAP injection, XPath injection, remote code execution, XXE, SSRF, path traversal, backdoors, brute force, HTTP floods and bot abuse.
 
-<img src="/images/how-it-works.png" width="800" />
+## What you can switch on per application
 
-By deploying a WAF in front of a web application, a shield is placed between the web application and the Internet. While a proxy server protects a client machine’s identity by using an intermediary, a WAF is a type of reverse-proxy, protecting the server from exposure by having clients pass through the WAF before reaching the server.
+| Function | What it does |
+| --- | --- |
+| Block web attacks | Inspects each request and blocks the ones that carry an attack |
+| Rate limiting | Limits floods, brute-force attempts and traffic peaks from one source |
+| Anti-bot challenge | Shows a check page, real browsers pass and automated clients stop |
+| Authentication challenge | Asks for a password before the application is shown |
+| Dynamic protection | Encrypts the HTML and JavaScript of a page differently on each visit |
 
-A WAF protects your web apps by filtering, monitoring, and blocking any malicious HTTP/S traffic traveling to the web application, and prevents any unauthorized data from leaving the app. It does this by adhering to a set of policies that help determine what traffic is malicious and what traffic is safe. Just as a proxy server acts as an intermediary to protect the identity of a client, a WAF operates in similar fashion but acting as a reverse proxy intermediary that protects the web app server from a potentially malicious client.
+## Requirements
 
-its core capabilities include:
+- A Linux server with Docker and Docker Compose
+- A free `/24` private subnet for the containers (`SUBNET_PREFIX`)
+- Ports 80 and 443 for the proxy, 9443 for the console
 
-- Defenses for web attacks
-- Proactive bot abused defense 
-- HTML & JS code encryption
-- IP-based rate limiting
-- Web Access Control List
+## Installation
 
-#### ⚡️ Screenshots
+```bash
+git clone --recurse-submodules https://github.com/hitechcloudvn/HiTechCloud_vCWAF.git
+cd HiTechCloud_vCWAF
+docker compose up -d
+```
 
-| <img src="./images/screenshot-1.png" width=370 /> | <img src="./images/screenshot-2.png" width=370 /> |
-| ------------------------------------------------- | ------------------------------------------------- | 
-| <img src="./images/screenshot-3.png" width=370 /> | <img src="./images/screenshot-4.png" width=370 /> | 
+`compose.yaml` reads these variables from `.env` or the environment:
 
-Get [Live Demo](https://demo.hitechwaf.vn:9443/)
+| Variable | Required | Meaning |
+| --- | --- | --- |
+| `HITECHCLOUD_VCwAF_DIR` | yes | Data and log directory on the host |
+| `IMAGE_PREFIX`, `IMAGE_TAG` | yes | Registry prefix and version of the images |
+| `ARCH_SUFFIX`, `REGION`, `RELEASE` | no | Suffixes of the image names |
+| `SUBNET_PREFIX` | yes | First three octets of the container network |
+| `POSTGRES_PASSWORD` | yes | Database password |
+| `MGT_PORT` | no | Console port, default `9443` |
+| `EXTENDED_PORT` | no | Extended API port, default `8443` |
+| `EXTENDED_JWT_SECRET`, `EXTENDED_ADMIN_TOKEN`, `EXTENDED_CLUSTER_SECRET` | set them | Secrets of the extended API |
 
-## 🔥 FEATURES
+The step-by-step guides are on the documentation site: [deploy](https://docs.hitechwaf.vn/en/GetStarted/Deploy) and [add an application](https://docs.hitechwaf.vn/en/GetStarted/AddApplication).
 
-List of the main features as follows:
+## Extended API
 
-- **`Block Web Attacks`**
-  - It defenses for all of web attacks, such as `SQL injection`, `XSS`, `code injection`, `os command injection`, `CRLF injection`, `XXE`, `SSRF`, `path traversal` and so on.
-- **`Rate Limiting`**
-  - Defend your web apps against `DoS attacks`, `bruteforce attempts`, `traffic surges`, and other types of abuse by throttling traffic that exceeds defined limits.
-- **`Anti-Bot Challenge`**
-  - Anti-Bot challenges to protect your website from `bot attacks`, human users will be allowed, crawlers and bots will be blocked.
-- **`Authentication Challenge`**
-  - When authentication challenge turned on, visitors need to enter the password, otherwise they will be blocked.
-- **`Dynamic Protection`**
-  - When dynamic protection turned on, html and js codes in your web server will be dynamically encrypted by each time you visit.
+The `extended` container is built from `Dockerfile.extended`. It serves `/health`, `/metrics` and these groups under `/api/v2`: tenants, API security, JWT, GraphQL, bots, rate limits, IP reputation, threat intelligence, GeoIP, SIEM, syslog, webhooks, backups, cluster, gateway, Prometheus and OpenTelemetry. The database schema is in [`migrations/`](migrations).
 
-#### 🧩 Showcases
+> [!WARNING]
+> This API is under development. Several services still have `TODO` code (GraphQL analysis, JWT validation, syslog delivery, SIEM forwarding, cluster sync). Treat it as an internal service and do not publish port 8443 to the internet.
 
-|                               | Legitimate User                                     | Malicious User                                                   |
-| ----------------------------- | --------------------------------------------------- | ---------------------------------------------------------------- | 
-| **`Block Web Attacks`**       | <img src="./images/skeleton.png" width=270 />       | <img src="./images/blocked-for-attack-detected.png" width=270 /> |
-| **`Rate Limiting`**           | <img src="./images/skeleton.png" width=270 />       | <img src="./images/blocked-for-access-too-fast.png" width=270 /> |
-| **`Anti-Bot Challenge`**       | <img src="./images/captcha-1.gif" width=270 />      | <img src="./images/captcha-2.gif" width=270 />                     |
-| **`Auth Challenge`**          | <img src="./images/auth-1.gif" width=270 />         | <img src="./images/auth-2.gif" width=270 />                        |
-| **`HTML Dynamic Protection`** | <img src="./images/dynamic-html-1.png" width=270 /> | <img src="./images/dynamic-html-2.png" width=270 />              |
-| **`JS Dynamic Protection`**   | <img src="./images/dynamic-js-1.png" width=270 />   | <img src="./images/dynamic-js-2.png" width=270 />                | 
+## Integrations
 
-## 🚀 Quickstart
+- [MCP server](mcp_server/README.md): tools for AI assistants to create applications, allow and deny rules, and read attack events
+- [Ingress-NGINX](sdk/ingress-nginx/README.md): plugin for Kubernetes ingress traffic
+- [Kong plugin](https://github.com/hitechcloudvn/kong-hitechcloud-vcwaf), [Traefik plugin](https://github.com/hitechcloudvn/traefik-hitechcloud-vcwaf), [OpenResty library](https://github.com/hitechcloudvn/lua-resty-t1k), [Go library](https://github.com/hitechcloudvn/t1k-go)
+- [BlazeHTTP](https://github.com/hitechcloudvn/blazehttp): measures how many attack samples a WAF blocks, and how many normal requests it blocks by mistake
 
-#### 📦 Installing
+## Support
 
-Information on how to install HiTechCloud vCWAF can be found in the [Install Guide](https://docs.hitechwaf.vn/en/GetStarted/Deploy)
+Open a [GitHub issue](https://github.com/hitechcloudvn/HiTechCloud_vCWAF/issues) for bugs and questions. For the PRO edition, contact HiTechCloud for plans and prices.
 
-#### ⚙️ Protecting Web Apps
+## License
 
-to see [Configuration](https://docs.hitechwaf.vn/en/GetStarted/AddApplication)
+See [LICENSE.md](LICENSE.md) (GPL-3.0).
 
-## 📋 More Informations
+## Project documents
 
-#### Effect Evaluation
-
-| Metric            | ModSecurity, Level 1 | CloudFlare, Free     | HiTechCloud vCWAF, Balance | HiTechCloud vCWAF, Strict |
-| ----------------- | -------------------- | -------------------- | ---------------------- | --------------------- |
-| Total Samples     | 33669                | 33669                | 33669                  | 33669                 |
-| **Detection**     | 69.74%               | 10.70%               | 71.65%                 | **76.17%**            |
-| **False Positive**| 17.58%               | 0.07%                | **0.07%**              | 0.22%                 |
-| **Accuracy**      | 82.20%               | 98.40%               | **99.45%**             | 99.38%                |
-
-
-#### Is HiTechCloud vCWAF Production-Ready?
-
-Yes, HiTechCloud vCWAF is production-ready.
-
-- Over 400,000 installations worldwide
-- Protecting over 1,000,000 Websites
-- Handling over 30,000,000,000 HTTP Requests Daily
-
-#### 🌟 Community Recognition
-
-- Rated **10.0/10** by [HelloGitHub](https://hellogithub.com/en/repository/0d07cfe266af4c25ba3eadf2c3d06f50)
-- Listed in [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
-- Recognized as the most popular open-source web firewall on GitHub
-
-#### 🔌 Ecosystem Integrations
-
-- [HiTechCloud vCWAF MCP Server](./mcp_server/README.md) for AI-assisted management and control
-- [Ingress-NGINX](./sdk/ingress-nginx/README.md) plugin for protecting Kubernetes ingress traffic
-- [Kong Gateway](./sdk/kong/Readme.md) plugin for protecting APIs and services
-
-#### 🙋‍♂️ Community
-
-For questions and support, please [open a GitHub issue](https://github.com/hitechcloudvn/HiTechCloud_vCWAF/issues). You can also follow us on X for news and updates.
-
-<p align="left">
-  <a target="_blank" href="https://x.com/hitechcloud_vcwf"><img src="https://img.shields.io/badge/X.com-000000?style=flat&logo=x&logoColor=white"></a>
-</p>
-
-#### 💪 PRO Edition
-
-HiTechCloud vCWAF PRO is now available! Contact us for plans and pricing.
-
-#### 📝 License
-
-See [LICENSE](/LICENSE.md) for details.
+[License](LICENSE.md) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md)
